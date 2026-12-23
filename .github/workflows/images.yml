@@ -1,0 +1,54 @@
+name: Generate images
+on:
+  push:
+    paths: ["prompts/*.json"]
+  workflow_dispatch:
+    inputs:
+      file:
+        description: "prompts/NAME.json"
+        required: true
+permissions:
+  contents: write
+concurrency: images
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - name: Generate
+        env:
+          TOKEN: ${{ secrets.CF_API_TOKEN }}
+          ACC: 1ec44ff9019880f1ac5c63d0f82a94b2
+          FILE: ${{ inputs.file }}
+        run: |
+          pip install -q requests pillow
+          cat > /tmp/g.py <<'PY'
+          import os,io,json,base64,time,subprocess,sys,requests
+          from PIL import Image
+          fs=[os.environ["FILE"]] if os.environ.get("FILE") else subprocess.check_output(["git","diff","--name-only","--diff-filter=AM","HEAD~1","HEAD","--","prompts"],text=True).split()
+          bad=0
+          for f in fs:
+              d=json.load(open(f)); out="out/"+os.path.basename(f)[:-5]; os.makedirs(out,exist_ok=True)
+              for it in d["items"]:
+                  p=f"{out}/{it['id']}.jpg"
+                  if os.path.exists(p): continue
+                  form={"prompt":(None,it["prompt"]+" "+d.get("style","")),"width":(None,str(d.get("width",1344))),"height":(None,str(d.get("height",768))),"seed":(None,str(it.get("seed",7)))}
+                  for n,r in enumerate(it.get("refs",[])[:4]):
+                      im=Image.open(r if "/" in r else f"{out}/{r}.jpg").convert("RGB"); im.thumbnail((511,511)); b=io.BytesIO(); im.save(b,"JPEG",quality=95)
+                      form[f"input_image_{n}"]=(f"{n}.jpg",b.getvalue(),"image/jpeg")
+                  for k in range(3):
+                      r=requests.post(f"https://api.cloudflare.com/client/v4/accounts/{os.environ['ACC']}/ai/run/@cf/black-forest-labs/flux-2-klein-4b",headers={"Authorization":"Bearer "+os.environ["TOKEN"]},files=form,timeout=180)
+                      if r.ok:
+                          Image.open(io.BytesIO(base64.b64decode(r.json()["result"]["image"]))).convert("RGB").save(p,quality=95); print("OK",p); break
+                      print(it["id"],r.status_code,r.text[:400]); time.sleep(5)
+                  else: bad+=1
+          sys.exit(1 if bad else 0)
+          PY
+          python /tmp/g.py
+      - name: Save
+        if: always()
+        run: |
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add out 2>/dev/null && git commit -qm "images" && git push || echo nothing
