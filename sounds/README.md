@@ -6,6 +6,8 @@ All third-party files are CC0 (public domain, commercial use allowed). `own` = s
 
 ## Music
 
+**НЕ УТВЕРЖДЕНА (Павел, 23.12.2026): в ролики не ставить. Под первую историю найти хорошую мрачную музыку.**
+
 - `music/cosy_soul_release.ogg` (уют, 233s) Soul Release by Ruskerdax https://opengameart.org/content/soul-release
 - `music/cosy_another_august.ogg` (уют, 207s) Another August by cynicmusic https://opengameart.org/content/another-august
 - `music/cosy_november_snow.ogg` (уют, 350s) November Snow by cynicmusic https://opengameart.org/content/november-snow
