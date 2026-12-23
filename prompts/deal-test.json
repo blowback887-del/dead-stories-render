@@ -1,0 +1,9 @@
+{"width":1344,"height":768,
+"style":"Dark cinematic horror film still, single warm light source, deep black shadows, amber tones, realistic skin and fabric, fine film grain, photorealistic, no text, no watermark.",
+"items":[
+{"id":"01-man","seed":11,"prompt":"Medium close-up portrait of an elegant handsome older man, 65, neat silver hair, short trimmed grey beard, dark green cable-knit wool cardigan over a dark shirt, calm confident half-smile. He sits at a wooden table with old playing cards, lit by one brass desk lamp."},
+{"id":"02-game","seed":12,"refs":["01-man"],"prompt":"The same man from the reference image sits at a small wooden card table holding playing cards. In the foreground, seen from behind over the shoulder, a figure in a ragged black hooded robe faces him. One brass desk lamp between them, old family portraits on the dark wall."},
+{"id":"03-ace","seed":13,"prompt":"Extreme close-up of a skeletal bone hand emerging from a ragged black sleeve, placing one ace of spades on a scratched dark wooden table. Brass desk lamp glow from the right, faint smoke, shallow depth of field."},
+{"id":"04-frame","seed":14,"prompt":"A wall covered with old framed family portraits in a dark hallway. In the center hangs one empty ornate frame with bare black canvas, lit by a narrow beam of warm light, dust in the air."},
+{"id":"05-death","seed":15,"prompt":"Front view of the Grim Reaper in a ragged black hood sitting at a small wooden card table, face completely hidden in black shadow, only two small glowing red eyes visible, skeletal bone hands holding playing cards, brass desk lamp on the table, old portraits on the wall behind."}
+]}
