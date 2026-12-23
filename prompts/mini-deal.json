@@ -1,0 +1,111 @@
+{
+ "width": 1344,
+ "height": 768,
+ "style": "Dark cinematic horror film still, 16:9, single warm amber light source, deep black shadows, photorealistic, realistic fabric and skin, fine film grain, no text, no watermark.",
+ "items": [
+  {
+   "id": "01-table",
+   "seed": 21,
+   "refs": [
+    "refs/lamp.jpg"
+   ],
+   "prompt": "An empty old wooden card table with two empty chairs facing each other in a dark room at night. A deck of cards lies face down in the middle. The brass desk lamp from the reference image, bare glowing bulb, is the only light. Framed portraits barely visible on the dark wall. Nobody is in the room."
+  },
+  {
+   "id": "02-man",
+   "seed": 21,
+   "refs": [
+    "refs/man.jpg"
+   ],
+   "prompt": "The same older man from image 1, same face, same dark green cable-knit cardigan, sits at the card table and looks down at the playing cards he holds close to his chest, card backs facing the camera. Brass desk lamp on the right."
+  },
+  {
+   "id": "03-death",
+   "seed": 21,
+   "refs": [
+    "refs/death.jpg",
+    "refs/lamp.jpg"
+   ],
+   "prompt": "The same hooded figure from image 1 with a face hidden in black shadow and two glowing red eyes, sits at a wooden card table holding a fan of playing cards in his skeletal bone hands, card backs facing the camera. Brass desk lamp on the right. Bare dark wall with a few framed portraits. No Christmas tree, no microphone, no fireplace, no mug."
+  },
+  {
+   "id": "04-duel",
+   "seed": 21,
+   "refs": [
+    "refs/man.jpg",
+    "refs/death.jpg"
+   ],
+   "prompt": "Wide side view. The older man in the dark green cardigan from image 1 sits on the left of a wooden card table, the hooded figure with red eyes and skeletal hands from image 2 sits on the right, facing each other over playing cards. One brass desk lamp hangs light over the table. The rest of the room is black. No Christmas tree, no microphone."
+  },
+  {
+   "id": "05-hand",
+   "seed": 21,
+   "refs": [
+    "refs/hand.jpg"
+   ],
+   "prompt": "Extreme close-up. The skeletal hand of bare dry white bones from image 1, coming out of a ragged black sleeve, slides one face-down playing card with a dark red patterned back across a scratched wooden table. Warm lamp light from the right."
+  },
+  {
+   "id": "06-win",
+   "seed": 21,
+   "refs": [
+    "refs/man.jpg"
+   ],
+   "prompt": "Over the shoulder of the black hooded figure, out of focus in the foreground. The same older man from image 1 leans back in a leather armchair with a quiet triumphant smile, cards lie face down on the table. Brass desk lamp."
+  },
+  {
+   "id": "07-wife",
+   "seed": 21,
+   "refs": [],
+   "prompt": "An old framed portrait photograph hanging on a dark wall, sepia toned, seen straight on, a narrow beam of warm light falls on it. In the photo: a kind elegant woman of about 55 with wavy hair and a pearl necklace, gentle smile. Thin black mourning ribbon across the corner of the frame."
+  },
+  {
+   "id": "08-brother",
+   "seed": 22,
+   "refs": [],
+   "prompt": "An old framed portrait photograph hanging on a dark wall, sepia toned, seen straight on, a narrow beam of warm light falls on it. In the photo: a sturdy man of about 60 with a moustache and a flat cap, serious look. Thin black mourning ribbon across the corner of the frame."
+  },
+  {
+   "id": "09-friend",
+   "seed": 23,
+   "refs": [],
+   "prompt": "An old framed portrait photograph hanging on a dark wall, sepia toned, seen straight on, a narrow beam of warm light falls on it. In the photo: a cheerful bald man of about 65 with round glasses and a bow tie. Thin black mourning ribbon across the corner of the frame."
+  },
+  {
+   "id": "10-wall",
+   "seed": 21,
+   "refs": [
+    "refs/man.jpg"
+   ],
+   "prompt": "Seen from behind, the older man with silver hair and a dark green cable-knit cardigan from image 1 stands alone, small in the frame, in front of a tall dark wall covered with many framed portraits. One narrow beam of warm light. Lonely, heavy atmosphere."
+  },
+  {
+   "id": "11-daughter",
+   "seed": 24,
+   "refs": [],
+   "prompt": "An old framed portrait photograph hanging on a dark wall, sepia toned, seen straight on, a narrow beam of warm light falls on it. In the photo: a smiling adult woman of about 38 with dark shoulder-length hair and a wool coat. No ribbon on the frame. Around this frame hang other portraits in deep shadow."
+  },
+  {
+   "id": "12-phone",
+   "seed": 25,
+   "refs": [],
+   "prompt": "Close-up of an old black rotary telephone on a small wooden side table in a dark hallway at night. Thin cold blue moonlight from a window mixed with a warm glow from the doorway behind. Empty, silent, tense."
+  },
+  {
+   "id": "13-fear",
+   "seed": 21,
+   "refs": [
+    "refs/man.jpg"
+   ],
+   "prompt": "Tight close-up of the face of the same older man from image 1. The smile is gone, eyes wide with sudden dread, looking to the side of the camera. Half of the face in black shadow, warm lamp light on the other half."
+  },
+  {
+   "id": "14-door",
+   "seed": 21,
+   "refs": [
+    "refs/death.jpg"
+   ],
+   "prompt": "The tall hooded figure from image 1 with two glowing red eyes stands in a dark open doorway at the end of a long hallway, holding a scythe, warm light behind him makes a silhouette. Framed portraits on both walls. No Christmas tree, no microphone."
+  }
+ ]
+}
