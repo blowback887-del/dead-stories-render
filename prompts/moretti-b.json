@@ -1,0 +1,45 @@
+{
+ "width": 768,
+ "height": 1344,
+ "style": "Gothic dark comedy film still for adults, vertical composition, old New Jersey apartment, warm golden lamp light, rich amber and brown colors, small touch of cold blue, floral wallpaper, old wood, lived-in details, shallow depth of field, expressive natural face, 35mm film, photorealistic, no text, no letters, no watermark.",
+ "items": [
+  {
+   "id": "30-stairs",
+   "seed": 300,
+   "refs": [
+    "refs/death-tall.jpg"
+   ],
+   "prompt": "The same very tall hooded figure from image 1: ragged torn black burlap robe, deep pointed hood, inside of the hood only empty black void with two small glowing red eyes, no face, bare white skeleton bone hands, majestic and motionless, climbs the stairs of a very dark old apartment stairwell at night, seen from above over the wooden banister. All lamps are off, no lit lamps anywhere, only cold blue moonlight from a tall window, deep shadows."
+  },
+  {
+   "id": "31-bell",
+   "seed": 301,
+   "refs": [
+    "refs/hand.jpg"
+   ],
+   "prompt": "Extreme close-up of a small round brass electric doorbell push button mounted on dark wallpaper. The tip of one bony index finger of the white skeleton hand from image 1 presses the button. Ragged black sleeve, night, dark blue shadows, no lamps."
+  },
+  {
+   "id": "32-sandwich",
+   "seed": 302,
+   "refs": [],
+   "prompt": "Close-up at floor level, two slices of white bread with ham, lettuce and tomato, a sandwich fallen apart on a worn wooden floor, next to the frayed torn hem of a long black burlap robe. Warm light from a doorway, dark corridor."
+  },
+  {
+   "id": "33-fifteen",
+   "seed": 303,
+   "refs": [
+    "refs/moretti.jpg"
+   ],
+   "prompt": "Medium close-up from the waist up, the same man from image 1 with slicked dark hair, silver temples and thick moustache, gold chain, wearing the white sleeveless ribbed undershirt and brown suspenders, standing behind the kitchen table with arms spread wide, mouth wide open, shouting with theatrical outrage, hanging lamp swinging above."
+  },
+  {
+   "id": "34-final",
+   "seed": 304,
+   "refs": [
+    "refs/death-tall.jpg"
+   ],
+   "prompt": "Extreme frontal close-up. The same very tall hooded figure from image 1: ragged torn black burlap robe, deep pointed hood, inside of the hood only empty black void with two small glowing red eyes, no face, bare white skeleton bone hands, majestic and motionless, hood fills the whole frame, coming out of total darkness, warm rim light on the rough torn cloth, background completely black."
+  }
+ ]
+}
