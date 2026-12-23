@@ -1,0 +1,81 @@
+{
+ "width": 1344,
+ "height": 768,
+ "style": "Hauntingly beautiful dark gothic cinema still, very low-key lighting, almost everything sinks into pure black, one weak light source, cold desaturated colors with a faint sickly amber, unsettling stillness, natural skin texture with pores, no plastic skin, no smile, 35mm film grain, photorealistic, no text, no watermark.",
+ "items": [
+  {
+   "id": "01-death",
+   "seed": 31,
+   "refs": [
+    "refs/death.jpg",
+    "refs/hand.jpg"
+   ],
+   "prompt": "Close portrait of the hooded figure from image 1. The ragged black hood fills most of the frame and dissolves into the darkness, the face is an empty black void, two small dim ember-red eyes deep inside. One skeletal bone hand is raised slowly toward the viewer out of the dark. Cold faint rim light on the torn fabric. Plain black background, no room, no Christmas tree, no microphone."
+  },
+  {
+   "id": "02-death-tall",
+   "seed": 31,
+   "refs": [
+    "refs/death.jpg"
+   ],
+   "prompt": "Full length wide shot. The hooded figure from image 1 stands motionless and unnaturally tall in a foggy bare forest at night, holding a scythe, ragged black robe trailing on wet ground, two small red eyes under the hood. Weak cold moonlight behind him. No Christmas tree, no microphone, no room."
+  },
+  {
+   "id": "03-woman-beauty",
+   "seed": 31,
+   "refs": [],
+   "prompt": "Close portrait of a strikingly beautiful adult woman of 27 with an unusual memorable face: very pale porcelain skin, sharp high cheekbones, large wide-set light grey eyes that stare straight into the camera without blinking, thick dark eyebrows, long wet-looking black hair, dark high-collar dress. Perfectly still, calm, as if she knows how you will die."
+  },
+  {
+   "id": "04-woman-dark",
+   "seed": 32,
+   "refs": [],
+   "prompt": "Portrait of a beautiful but frightening adult woman of 27, long straight pale blond hair covering one side of her face, one visible very light blue eye, faint dark shadows under the eyes, thin bluish lips, black lace mourning dress with high neck. She stands in a dark doorway and tilts her head slightly."
+  },
+  {
+   "id": "05-boy",
+   "seed": 31,
+   "refs": [],
+   "prompt": "Portrait of a 10-year-old boy with an unusual memorable face: pale skin, neatly combed dark hair, very large dark serious eyes, an old-fashioned black wool coat buttoned to the neck with a white shirt collar. He stands completely still in a dark hallway and looks calmly at the camera with the gaze of a very old man. A single candle lights him from below."
+  },
+  {
+   "id": "06-boy-far",
+   "seed": 31,
+   "refs": [
+    "05-boy"
+   ],
+   "prompt": "Wide shot. A 10-year-old boy with dark combed hair in an old-fashioned black wool coat stands alone at the far end of a long dark hallway, small in the frame, facing the camera, face half lost in shadow, one weak lamp above him."
+  },
+  {
+   "id": "07-man-handsome",
+   "seed": 31,
+   "refs": [],
+   "prompt": "Close portrait of a handsome man of 40 with an unsettling memorable face: long sharp features, deep-set pale green eyes, hollow cheeks, slicked back dark hair with a grey streak, clean shaven, black suit with a high collar. Half of the face in complete darkness. Polite, calm, dangerous."
+  },
+  {
+   "id": "08-man-dark",
+   "seed": 33,
+   "refs": [],
+   "prompt": "Portrait of a gaunt man of 50 with a strong memorable face: heavy brow, one eye clouded white, short grey stubble, a thin old scar across the eyebrow, long worn black coat, wide-brimmed black hat. He emerges from darkness holding an old lantern, light from below."
+  },
+  {
+   "id": "09-arthur",
+   "seed": 31,
+   "refs": [
+    "refs/man.jpg"
+   ],
+   "prompt": "The same older man from image 1, same face, but exhausted by grief: hollow cheeks, dark circles under the eyes, messy silver hair, black mourning suit instead of the cardigan. He sits in almost complete darkness, only one side of the face lit by a dying lamp."
+  },
+  {
+   "id": "10-family",
+   "seed": 34,
+   "refs": [
+    "03-woman-beauty",
+    "05-boy",
+    "07-man-handsome",
+    "01-death"
+   ],
+   "prompt": "Formal old family portrait in an almost black room. In the front a pale 10-year-old boy in a black coat from image 2 stands beside a seated beautiful pale woman with black hair from image 1. Behind them stands the man in a black suit from image 3. Behind all of them towers the hooded figure with small red eyes from image 4, with a skeletal hand resting on the back of the chair. Everyone stares at the camera, nobody smiles."
+  }
+ ]
+}
