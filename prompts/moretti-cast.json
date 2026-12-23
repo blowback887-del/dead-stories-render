@@ -1,0 +1,25 @@
+{
+ "width": 768,
+ "height": 1344,
+ "style": "Gothic dark comedy film still for adults, vertical composition, New Jersey apartment building, warm golden lamp light, rich amber and brown colors, small touch of cold blue, worn wallpaper, old wood, lived-in details, shallow depth of field, expressive natural face, 35mm film, photorealistic, no text, no watermark.",
+ "items": [
+  {
+   "id": "01-moretti",
+   "seed": 11,
+   "prompt": "Waist-up portrait. Vincent, a handsome slick 52-year-old Italian-American used car salesman, thick dark wavy hair with silver temples combed back, strong nose, sly lively brown eyes, thin moustache, thin gold chain, wearing a white sleeveless ribbed undershirt and dark suit trousers with suspenders. He stands in his small kitchen at night with a confident sly salesman smile, looking at the camera."
+  },
+  {
+   "id": "02-moretti",
+   "seed": 29,
+   "prompt": "Waist-up portrait. Vincent, a handsome slick 52-year-old Italian-American used car salesman, thick dark wavy hair with silver temples combed back, strong nose, sly lively brown eyes, thin moustache, thin gold chain, wearing a white sleeveless ribbed undershirt and dark suit trousers with suspenders. He stands in his small kitchen at night with a confident sly salesman smile, looking at the camera."
+  },
+  {
+   "id": "03-death-landing",
+   "seed": 33,
+   "refs": [
+    "refs/death.jpg"
+   ],
+   "prompt": "Full body shot. The hooded figure from image 1, very tall, majestic and perfectly still, ragged torn black burlap robe with a deep pointed hood and frayed edges, inside of the hood is a completely empty black void with no face, no skin, no beard, only two small glowing red eyes, bare white skeleton hands, no zipper, no drawstrings, no Christmas tree, no microphone, holding a tall scythe upright, stands on the dark landing of an old apartment building in front of a closed wooden door, unlit corridor, faint blue light from the stair window behind."
+  }
+ ]
+}
