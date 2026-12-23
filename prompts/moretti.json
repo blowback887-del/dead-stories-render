@@ -1,0 +1,218 @@
+{
+ "width": 768,
+ "height": 1344,
+ "style": "Gothic dark comedy film still for adults, vertical composition, old New Jersey apartment, warm golden lamp light, rich amber and brown colors, small touch of cold blue, floral wallpaper, old wood, lived-in details, shallow depth of field, expressive natural face, 35mm film, photorealistic, no text, no letters, no watermark.",
+ "items": [
+  {
+   "id": "01-cars",
+   "seed": 100,
+   "refs": [
+    "refs/moretti.jpg"
+   ],
+   "prompt": "Medium shot, the same man from image 1 with slicked dark hair, silver temples and moustache, gold chain, wearing a shiny brown 1970s suit with wide lapels, leans on the hood of an old used sedan at a car lot at dusk, string lights above, sly winning smile, arms open."
+  },
+  {
+   "id": "02-ring",
+   "seed": 101,
+   "refs": [
+    "refs/moretti.jpg"
+   ],
+   "prompt": "Medium shot, the same man from image 1 with slicked dark hair, silver temples and moustache, gold chain, wearing a brown suit, inside a small jewelry shop, holds a tiny gold ring up to the lamp with a doubtful haggling expression; behind the counter an exhausted old jeweler wipes his forehead."
+  },
+  {
+   "id": "03-rule",
+   "seed": 102,
+   "refs": [
+    "refs/moretti.jpg"
+   ],
+   "prompt": "Close portrait, the same man from image 1 with slicked dark hair, silver temples and moustache, gold chain, wearing a brown suit, presses one index finger to his closed lips in a silence gesture, knowing eyes looking at the camera, dim car dealership office behind."
+  },
+  {
+   "id": "04-stairs",
+   "seed": 103,
+   "refs": [
+    "refs/death-tall.jpg"
+   ],
+   "prompt": "Low angle shot from below. The same very tall hooded figure from image 1: ragged torn black burlap robe, deep pointed hood, inside of the hood only empty black void with two small glowing red eyes, no face, bare white skeleton bone hands, majestic and motionless, climbs a dark narrow wooden staircase of an old apartment building, a dead unlit bulb hanging above, cold blue window light behind."
+  },
+  {
+   "id": "05-bell",
+   "seed": 104,
+   "refs": [
+    "refs/hand.jpg"
+   ],
+   "prompt": "Extreme close-up. A bare white skeleton hand from image 1 coming out of a ragged black sleeve presses a small round brass doorbell button with one bony finger, dark old wooden door, no number on the door."
+  },
+  {
+   "id": "06-open",
+   "seed": 105,
+   "refs": [
+    "refs/moretti.jpg"
+   ],
+   "prompt": "Medium shot from the dark corridor. A wooden door is open, in the bright doorway stands the same man from image 1 with slicked dark hair, silver temples and moustache, gold chain, wearing the white ribbed undershirt and brown suspenders, holding a big sandwich, frozen in shock, eyes wide, mouth open, looking up at someone very tall."
+  },
+  {
+   "id": "07-sandwich",
+   "seed": 106,
+   "refs": [],
+   "prompt": "Close-up at floor level. A big salami sandwich has fallen apart on a worn wooden doorstep, next to the frayed torn hem of a long black burlap robe. Warm light from the apartment, dark corridor."
+  },
+  {
+   "id": "08-stop",
+   "seed": 107,
+   "refs": [
+    "refs/moretti.jpg"
+   ],
+   "prompt": "Medium close-up, the same man from image 1 with slicked dark hair, silver temples and moustache, gold chain, wearing the white ribbed undershirt and brown suspenders, in the doorway holds both palms up toward the camera in a stop gesture, sweating, forced nervous grin, talking fast."
+  },
+  {
+   "id": "09-table",
+   "seed": 108,
+   "refs": [
+    "refs/death-tall.jpg",
+    "refs/moretti.jpg"
+   ],
+   "prompt": "Wide shot of a tiny kitchen at night. The same very tall hooded figure from image 1: ragged torn black burlap robe, deep pointed hood, inside of the hood only empty black void with two small glowing red eyes, no face, bare white skeleton bone hands, majestic and motionless, sits at a small round table on the left; opposite on the right sits the same man from image 2 with slicked dark hair, silver temples and moustache, gold chain, wearing the white ribbed undershirt and brown suspenders, leaning forward. A bottle of whiskey and two glasses between them, one low hanging lamp above the table."
+  },
+  {
+   "id": "10-whiskey",
+   "seed": 109,
+   "refs": [
+    "refs/moretti.jpg"
+   ],
+   "prompt": "Close shot, the same man from image 1 with slicked dark hair, silver temples and moustache, gold chain, wearing the white ribbed undershirt and brown suspenders, throws his head back and drinks a glass of whiskey in one gulp, a second full glass already in his other hand, small night kitchen."
+  },
+  {
+   "id": "11-thirty",
+   "seed": 110,
+   "refs": [
+    "refs/moretti.jpg"
+   ],
+   "prompt": "Medium close-up over a kitchen table, the same man from image 1 with slicked dark hair, silver temples and moustache, gold chain, wearing the white ribbed undershirt and brown suspenders, leans toward the camera with a greedy nervous smile, one finger raised, bargaining, lamp above."
+  },
+  {
+   "id": "12-silent",
+   "seed": 111,
+   "refs": [
+    "refs/death-tall.jpg"
+   ],
+   "prompt": "Frontal close portrait. The same very tall hooded figure from image 1: ragged torn black burlap robe, deep pointed hood, inside of the hood only empty black void with two small glowing red eyes, no face, bare white skeleton bone hands, majestic and motionless, sits perfectly still at a kitchen table, bone hands folded on the table next to an empty whiskey glass, lamp light on the rough cloth, floral wallpaper behind."
+  },
+  {
+   "id": "13-twenty",
+   "seed": 112,
+   "refs": [
+    "refs/moretti.jpg"
+   ],
+   "prompt": "Medium close-up, the same man from image 1 with slicked dark hair, silver temples and moustache, gold chain, wearing the white ribbed undershirt and brown suspenders, hands clasped in begging, eyebrows raised, sweat on his forehead, pleading to the camera across a kitchen table, lamp light."
+  },
+  {
+   "id": "14-fifteen",
+   "seed": 113,
+   "refs": [
+    "refs/moretti.jpg"
+   ],
+   "prompt": "Medium shot, the same man from image 1 with slicked dark hair, silver temples and moustache, gold chain, wearing the white ribbed undershirt and brown suspenders, has jumped up from the kitchen table, arms spread wide, shouting with theatrical outrage, hair falling on the forehead, knocked over chair, swinging lamp."
+  },
+  {
+   "id": "15-clock",
+   "seed": 114,
+   "refs": [],
+   "prompt": "Close-up of an old round wooden wall clock with a brass pendulum on faded floral wallpaper, the shadow of a pointed hood falls on the wall beside it, warm lamp light."
+  },
+  {
+   "id": "16-ten",
+   "seed": 115,
+   "refs": [
+    "refs/moretti.jpg"
+   ],
+   "prompt": "Medium close-up, the same man from image 1 with slicked dark hair, silver temples and moustache, gold chain, wearing the white ribbed undershirt and brown suspenders, exhausted, hair messy, sweat dripping, stretches his open hand forward to the camera across the table for a handshake, desperate hopeful eyes."
+  },
+  {
+   "id": "17-joy",
+   "seed": 116,
+   "refs": [
+    "refs/moretti.jpg"
+   ],
+   "prompt": "Medium close-up, the same man from image 1 with slicked dark hair, silver temples and moustache, gold chain, wearing the white ribbed undershirt and brown suspenders, laughs triumphantly with head tilted back, pointing his finger at the camera, eyes shining, night kitchen, lamp."
+  },
+  {
+   "id": "18-writing",
+   "seed": 117,
+   "refs": [
+    "refs/moretti.jpg"
+   ],
+   "prompt": "High angle shot, the same man from image 1 with slicked dark hair, silver temples and moustache, gold chain, wearing the white ribbed undershirt and brown suspenders, bends over the kitchen table and writes on a sheet of paper with a pen, sly concentrated face, tongue between the teeth, lamp light, whiskey bottle."
+  },
+  {
+   "id": "19-sign",
+   "seed": 118,
+   "refs": [
+    "refs/hand.jpg"
+   ],
+   "prompt": "Extreme close-up. A bare white skeleton hand from image 1 coming out of a ragged black sleeve holds an old fountain pen and signs an old paper sheet on a wooden kitchen table, warm lamp light, whiskey glass, blurred illegible lines."
+  },
+  {
+   "id": "20-smug",
+   "seed": 119,
+   "refs": [
+    "refs/moretti.jpg"
+   ],
+   "prompt": "Medium shot, the same man from image 1 with slicked dark hair, silver temples and moustache, gold chain, wearing the white ribbed undershirt and brown suspenders, leans on the frame of his open apartment door with crossed arms, extremely smug satisfied smile, looking up at the camera, warm light behind him, dark corridor in front."
+  },
+  {
+   "id": "21-turn",
+   "seed": 120,
+   "refs": [
+    "refs/death-tall.jpg"
+   ],
+   "prompt": "Medium shot. The same very tall hooded figure from image 1: ragged torn black burlap robe, deep pointed hood, inside of the hood only empty black void with two small glowing red eyes, no face, bare white skeleton bone hands, majestic and motionless, has stopped in the dark corridor and turns his hood back over the shoulder toward the camera, the red eyes glowing from the darkness, cold blue window light."
+  },
+  {
+   "id": "22-point",
+   "seed": 121,
+   "refs": [
+    "refs/moretti.jpg"
+   ],
+   "prompt": "Medium shot, the same man from image 1 with slicked dark hair, silver temples and moustache, gold chain, wearing the white ribbed undershirt and brown suspenders, stands in his doorway and points with a finger to the side across the corridor, uncertain frozen smile."
+  },
+  {
+   "id": "23-otto",
+   "seed": 122,
+   "refs": [],
+   "prompt": "Medium shot. A dignified very old 94-year-old thin German gentleman with white hair and round glasses, in his best old-fashioned dark suit and tie, sits calmly on a chair in his tidy small hallway facing the open door, hat on his knees, a small old suitcase beside him, gentle peaceful smile, waiting."
+  },
+  {
+   "id": "24-fade",
+   "seed": 123,
+   "refs": [
+    "refs/moretti.jpg"
+   ],
+   "prompt": "Extreme close-up of the face of the same man from image 1 with slicked dark hair, silver temples and moustache, gold chain, the smile is dying on his lips, eyes full of slowly growing fear, one side of the face in cold blue shadow."
+  },
+  {
+   "id": "25-book",
+   "seed": 124,
+   "refs": [
+    "refs/death-tall.jpg"
+   ],
+   "prompt": "Medium close-up. The same very tall hooded figure from image 1: ragged torn black burlap robe, deep pointed hood, inside of the hood only empty black void with two small glowing red eyes, no face, bare white skeleton bone hands, majestic and motionless, holds a huge ancient open leather book in bone hands, one bony finger pointing at a line on the yellowed page, dark corridor, blurred illegible handwriting."
+  },
+  {
+   "id": "26-paper",
+   "seed": 125,
+   "refs": [
+    "refs/hand.jpg"
+   ],
+   "prompt": "Close-up. A bare white skeleton hand from image 1 coming out of a ragged black sleeve holds up one sheet of paper with a signature toward the camera, dark corridor, warm light from a doorway, blurred illegible lines."
+  },
+  {
+   "id": "27-horror",
+   "seed": 126,
+   "refs": [
+    "refs/moretti.jpg"
+   ],
+   "prompt": "Medium close-up, the same man from image 1 with slicked dark hair, silver temples and moustache, gold chain, wearing the white ribbed undershirt and brown suspenders, stands in the doorway pale with horror, counting on his fingers, tears in his eyes, cold blue light."
+  }
+ ]
+}
