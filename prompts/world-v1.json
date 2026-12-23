@@ -1,0 +1,89 @@
+{
+ "width": 1344,
+ "height": 768,
+ "style": "Arthouse gothic cinema still, rich detailed set design filling the whole frame, visible background with depth, layered lighting: warm amber practical lights such as candles, lamps and fire mixed with cold blue light from windows, deep but readable shadows, muted green, ochre and dark red palette, carefully composed symmetrical frame, quiet surreal mood, natural skin texture, 35mm film grain, photorealistic, no text, no watermark.",
+ "items": [
+  {
+   "id": "01-death-tea",
+   "seed": 41,
+   "refs": [
+    "refs/death.jpg"
+   ],
+   "prompt": "Wide shot of a cosy old dining room. The hooded figure from image 1, face hidden in black shadow with two glowing red eyes, sits alone at a long table set for a birthday: a cake with lit candles, porcelain cups, wilted flowers, paper garlands. All other chairs are empty. Green patterned wallpaper, fireplace, snow falling outside a tall blue window. No microphone."
+  },
+  {
+   "id": "02-death-train",
+   "seed": 42,
+   "refs": [
+    "refs/death.jpg"
+   ],
+   "prompt": "The hooded figure from image 1 with two glowing red eyes and skeletal hands sits politely in the compartment of an old night train, scythe leaning in the corner next to the luggage, warm reading lamp, red velvet seats, a blue snowy landscape with a moon passing in the window. No Christmas tree, no microphone, no fireplace."
+  },
+  {
+   "id": "03-woman-bath",
+   "seed": 41,
+   "refs": [
+    "out/faces-v1/03-woman-beauty.jpg"
+   ],
+   "prompt": "The same black-haired pale woman with light grey eyes from image 1, in a dark high-collar dress, sits upright at an old vanity table in a faded green room, looking straight at the camera. Dozens of burning candles, dried roses, perfume bottles, old wallpaper peeling. In the round mirror behind her the reflection shows an empty room."
+  },
+  {
+   "id": "04-woman-greenhouse",
+   "seed": 43,
+   "refs": [
+    "out/faces-v1/04-woman-dark.jpg"
+   ],
+   "prompt": "The same pale blond woman from image 1, natural lips without makeup, in a long black lace high-neck dress, stands in the middle of an overgrown abandoned glass greenhouse at dusk. Warm lanterns hang among giant dark plants, black butterflies in the air, blue rain on the glass roof."
+  },
+  {
+   "id": "05-boy-toys",
+   "seed": 41,
+   "refs": [
+    "out/faces-v1/05-boy.jpg"
+   ],
+   "prompt": "The same 10-year-old boy with dark combed hair, black wool coat and white collar from image 1 sits on the floor of an old nursery and looks calmly at the camera. Around him in a perfect circle stand antique toys: a tin train, wooden horses, porcelain dolls, all turned to face him. Warm night lamp with a star projector, blue moonlight and snow in the window, faded wallpaper with birds."
+  },
+  {
+   "id": "06-boy-carousel",
+   "seed": 44,
+   "refs": [
+    "out/faces-v1/05-boy.jpg"
+   ],
+   "prompt": "Wide shot. The same 10-year-old boy in a black wool coat from image 1 stands in front of an old glowing carousel in an empty amusement park at night in fog. Warm bulbs of the carousel, wet asphalt with reflections, cold blue sky, one wooden horse is missing from the carousel."
+  },
+  {
+   "id": "07-man-hotel",
+   "seed": 41,
+   "refs": [
+    "out/faces-v1/07-man-handsome.jpg"
+   ],
+   "prompt": "The same handsome man of 40 with slicked back hair and a grey streak from image 1, in a dark red velvet suit, stands behind the reception desk of an old grand hotel. Behind him a wall of brass room keys with one key missing, green banker lamps, antique clock, palm plants, checkered floor. He looks politely at the camera."
+  },
+  {
+   "id": "08-man-boat",
+   "seed": 45,
+   "refs": [
+    "out/faces-v1/08-man-dark.jpg"
+   ],
+   "prompt": "The same old man with a black hat, grey stubble, one white eye and an old lantern from image 1 stands in a small wooden boat on a misty lake. The lantern glows warm, half sunken street lamps still burn above the water around him, blue dawn, old flooded houses with lit windows in the background."
+  },
+  {
+   "id": "09-arthur-room",
+   "seed": 41,
+   "refs": [
+    "refs/man.jpg"
+   ],
+   "prompt": "Wide shot. The same silver-haired older man from image 1 in his dark green cardigan sits in a worn leather armchair in a crowded old living room at night, playing cards on the table. Fireplace, grandfather clocks on every wall all showing the same time, stacks of books, family portraits turned to face the wall, blue snow in the window, one empty chair opposite him."
+  },
+  {
+   "id": "10-dinner",
+   "seed": 46,
+   "refs": [
+    "out/faces-v1/03-woman-beauty.jpg",
+    "out/faces-v1/05-boy.jpg",
+    "refs/death.jpg"
+   ],
+   "prompt": "Symmetrical dinner scene in a dark green dining room lit by a large candelabra. On the left sits the pale black-haired woman from image 1, on the right sits the 10-year-old boy in a black coat from image 2, at the far end of the table in the center sits the tall hooded figure with glowing red eyes from image 3. Plates with only playing cards on them, red wallpaper, stuffed birds, snow outside the window."
+  }
+ ]
+}
