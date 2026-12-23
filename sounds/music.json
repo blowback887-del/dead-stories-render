@@ -1,0 +1,173 @@
+[
+ {
+  "file": "music/cosy_soul_release.ogg",
+  "mood": "уют",
+  "seconds": 233,
+  "license": "CC0",
+  "title": "Soul Release",
+  "author": "Ruskerdax",
+  "source": "https://opengameart.org/content/soul-release"
+ },
+ {
+  "file": "music/cosy_another_august.ogg",
+  "mood": "уют",
+  "seconds": 207,
+  "license": "CC0",
+  "title": "Another August",
+  "author": "cynicmusic",
+  "source": "https://opengameart.org/content/another-august"
+ },
+ {
+  "file": "music/cosy_november_snow.ogg",
+  "mood": "уют",
+  "seconds": 350,
+  "license": "CC0",
+  "title": "November Snow",
+  "author": "cynicmusic",
+  "source": "https://opengameart.org/content/november-snow"
+ },
+ {
+  "file": "music/sad_esther.ogg",
+  "mood": "грусть",
+  "seconds": 81,
+  "license": "CC0",
+  "title": "Esther",
+  "author": "Kistol",
+  "source": "https://opengameart.org/content/esther"
+ },
+ {
+  "file": "music/sad_snowfall.ogg",
+  "mood": "грусть",
+  "seconds": 50,
+  "license": "CC0",
+  "title": "Snowfall",
+  "author": "Kistol",
+  "source": "https://opengameart.org/content/snowfall"
+ },
+ {
+  "file": "music/sad_vampires_piano.ogg",
+  "mood": "грусть",
+  "seconds": 90,
+  "license": "CC0",
+  "title": "Vampire's Piano",
+  "author": "TAD",
+  "source": "https://opengameart.org/content/vampires-piano"
+ },
+ {
+  "file": "music/sad_emotional_piano.ogg",
+  "mood": "грусть",
+  "seconds": 77,
+  "license": "CC0",
+  "title": "Emotional Piano",
+  "author": "Centurion_of_war",
+  "source": "https://opengameart.org/content/emotional-piano-0"
+ },
+ {
+  "file": "music/sad_winter_wind.ogg",
+  "mood": "грусть",
+  "seconds": 82,
+  "license": "CC0",
+  "title": "Winter Wind",
+  "author": "wipics",
+  "source": "https://opengameart.org/content/winter-wind"
+ },
+ {
+  "file": "music/eerie_haunted_beach.ogg",
+  "mood": "странно",
+  "seconds": 160,
+  "license": "CC0",
+  "title": "Haunted Beach ",
+  "author": "SterlingRay",
+  "source": "https://opengameart.org/content/haunted-beach"
+ },
+ {
+  "file": "music/eerie_goodbye_lullaby.ogg",
+  "mood": "странно",
+  "seconds": 32,
+  "license": "CC0",
+  "title": "Goodbye Lullaby - Day 4",
+  "author": "Zane Little Music",
+  "source": "https://opengameart.org/content/goodbye-lullaby-day-4"
+ },
+ {
+  "file": "music/eerie_dream_two.ogg",
+  "mood": "странно",
+  "seconds": 129,
+  "license": "CC0",
+  "title": "Dream 2 Ambience",
+  "author": "TokyoGeisha",
+  "source": "https://opengameart.org/content/dream-2-ambience"
+ },
+ {
+  "file": "music/eerie_doubts.ogg",
+  "mood": "странно",
+  "seconds": 96,
+  "license": "CC0",
+  "title": "Doubts",
+  "author": "Tsorthan Grove",
+  "source": "https://opengameart.org/content/doubts"
+ },
+ {
+  "file": "music/eerie_safe_space.ogg",
+  "mood": "странно",
+  "seconds": 148,
+  "license": "CC0",
+  "title": "Safe Space",
+  "author": "Tsorthan Grove",
+  "source": "https://opengameart.org/content/safe-space-0"
+ },
+ {
+  "file": "music/dark_lost_place.ogg",
+  "mood": "страх",
+  "seconds": 135,
+  "license": "CC0",
+  "title": "Lost in a bad place (horror ambience loop)",
+  "author": "congusbongus",
+  "source": "https://opengameart.org/content/lost-in-a-bad-place-horror-ambience-loop"
+ },
+ {
+  "file": "music/dark_cavern.ogg",
+  "mood": "страх",
+  "seconds": 120,
+  "license": "CC0",
+  "title": "Dark Cavern Ambient",
+  "author": "Paul Wortmann",
+  "source": "https://opengameart.org/content/dark-cavern-ambient"
+ },
+ {
+  "file": "music/dark_deeper_caverns.ogg",
+  "mood": "страх",
+  "seconds": 199,
+  "license": "CC0",
+  "title": "The Deeper Caverns",
+  "author": "Tsorthan Grove",
+  "source": "https://opengameart.org/content/the-deeper-caverns"
+ },
+ {
+  "file": "music/dark_shadows_gather.ogg",
+  "mood": "страх",
+  "seconds": 154,
+  "license": "CC0",
+  "title": "When the Shadows Gather",
+  "author": "Tsorthan Grove",
+  "source": "https://opengameart.org/content/when-the-shadows-gather"
+ },
+ {
+  "file": "music/dark_cold_silence.ogg",
+  "mood": "страх",
+  "seconds": 355,
+  "license": "CC0",
+  "title": "Cold Silence",
+  "author": "Eponasoft",
+  "source": "https://opengameart.org/content/cold-silence"
+ },
+ {
+  "file": "music/dark_haunted_memories.ogg",
+  "mood": "страх",
+  "seconds": 44,
+  "license": "CC0",
+  "title": "Haunted Memories",
+  "author": "Umplix",
+  "source": "https://opengameart.org/content/haunted-memories"
+ }
+]

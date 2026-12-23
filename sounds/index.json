@@ -1,0 +1,1622 @@
+[
+ {
+  "file": "home/phone_ring_old_1.ogg",
+  "name": "phone_ring_old",
+  "type": "effect",
+  "seconds": 4.9,
+  "license": "CC0",
+  "title": "rotary phone ring medium.wav",
+  "author": "AberNStein",
+  "source": "https://freesound.org/s/274289/"
+ },
+ {
+  "file": "home/phone_ring_old_2.ogg",
+  "name": "phone_ring_old",
+  "type": "effect",
+  "seconds": 7.5,
+  "license": "CC0",
+  "title": "rotary phone ring long.wav",
+  "author": "AberNStein",
+  "source": "https://freesound.org/s/274288/"
+ },
+ {
+  "file": "home/phone_pickup_1.ogg",
+  "name": "phone_pickup",
+  "type": "effect",
+  "seconds": 0.4,
+  "license": "CC0",
+  "title": "telephone_hang up_near.wav",
+  "author": "_stubb",
+  "source": "https://freesound.org/s/406240/"
+ },
+ {
+  "file": "home/phone_pickup_2.ogg",
+  "name": "phone_pickup",
+  "type": "effect",
+  "seconds": 4.2,
+  "license": "CC0",
+  "title": "Telephone_-_Pick_up_hang_up_03_L_Close_R_Distant.wav",
+  "author": "othercee",
+  "source": "https://freesound.org/s/273348/"
+ },
+ {
+  "file": "home/kettle_boil_1.ogg",
+  "name": "kettle_boil",
+  "type": "ambience",
+  "seconds": 9.0,
+  "license": "CC0",
+  "title": "teakettle.mp3",
+  "author": "kellyconidi",
+  "source": "https://freesound.org/s/218843/"
+ },
+ {
+  "file": "home/kettle_boil_2.ogg",
+  "name": "kettle_boil",
+  "type": "ambience",
+  "seconds": 10.7,
+  "license": "CC0",
+  "title": "Kettle Boiling.mp3",
+  "author": "_dc_",
+  "source": "https://freesound.org/s/203538/"
+ },
+ {
+  "file": "home/kettle_whistle_1.ogg",
+  "name": "kettle_whistle",
+  "type": "effect",
+  "seconds": 27.7,
+  "license": "CC0",
+  "title": "Tea kettle boiling whistling.wav",
+  "author": "sethlind",
+  "source": "https://freesound.org/s/265017/"
+ },
+ {
+  "file": "home/pour_tea_1.ogg",
+  "name": "pour_tea",
+  "type": "effect",
+  "seconds": 4.2,
+  "license": "CC0",
+  "title": "Pouring beer into a glass",
+  "author": "edhutschek",
+  "source": "https://freesound.org/s/215634/"
+ },
+ {
+  "file": "home/pour_tea_2.ogg",
+  "name": "pour_tea",
+  "type": "effect",
+  "seconds": 4.8,
+  "license": "CC0",
+  "title": "Pouring water into a metal cup.wav",
+  "author": "kristinhamby",
+  "source": "https://freesound.org/s/382635/"
+ },
+ {
+  "file": "home/cup_clink_1.ogg",
+  "name": "cup_clink",
+  "type": "effect",
+  "seconds": 1.9,
+  "license": "CC0",
+  "title": "TeaCup44.wav",
+  "author": "ahill86",
+  "source": "https://freesound.org/s/206171/"
+ },
+ {
+  "file": "home/cup_clink_2.ogg",
+  "name": "cup_clink",
+  "type": "effect",
+  "seconds": 0.8,
+  "license": "CC0",
+  "title": "Tea Cup Clank.wav",
+  "author": "RossBell",
+  "source": "https://freesound.org/s/389432/"
+ },
+ {
+  "file": "home/cup_clink_3.ogg",
+  "name": "cup_clink",
+  "type": "effect",
+  "seconds": 6.4,
+  "license": "CC0",
+  "title": "Two Saucers 170504_1507.wav",
+  "author": "megashroom",
+  "source": "https://freesound.org/s/391496/"
+ },
+ {
+  "file": "home/fireplace_1.ogg",
+  "name": "fireplace",
+  "type": "ambience",
+  "seconds": 24.5,
+  "license": "CC0",
+  "title": "fire-crackling.wav",
+  "author": "jmehlferber",
+  "source": "https://freesound.org/s/370938/"
+ },
+ {
+  "file": "home/fireplace_2.ogg",
+  "name": "fireplace",
+  "type": "ambience",
+  "seconds": 16.4,
+  "license": "CC0",
+  "title": "fire_crackling_oven.WAV",
+  "author": "Fasolt",
+  "source": "https://freesound.org/s/91114/"
+ },
+ {
+  "file": "home/fireplace_3.ogg",
+  "name": "fireplace",
+  "type": "ambience",
+  "seconds": 15.8,
+  "license": "CC0",
+  "title": "Crackling Fire.mp3",
+  "author": "SomeoneCool14",
+  "source": "https://freesound.org/s/419223/"
+ },
+ {
+  "file": "home/match_strike_1.ogg",
+  "name": "match_strike",
+  "type": "effect",
+  "seconds": 2.9,
+  "license": "CC0",
+  "title": "Lighting A Match OWI.wav",
+  "author": "miekyj",
+  "source": "https://freesound.org/s/326463/"
+ },
+ {
+  "file": "home/match_strike_2.ogg",
+  "name": "match_strike",
+  "type": "effect",
+  "seconds": 6.4,
+  "license": "CC0",
+  "title": "Match lighting 2.wav",
+  "author": "Adam_N",
+  "source": "https://freesound.org/s/164672/"
+ },
+ {
+  "file": "home/clock_tick_1.ogg",
+  "name": "clock_tick",
+  "type": "ambience",
+  "seconds": 24.0,
+  "license": "CC0",
+  "title": "Clock Ticking",
+  "author": "PhilllChabbb",
+  "source": "https://freesound.org/s/249580/"
+ },
+ {
+  "file": "home/clock_tick_2.ogg",
+  "name": "clock_tick",
+  "type": "ambience",
+  "seconds": 28.0,
+  "license": "CC0",
+  "title": "Ticking Kitchen Wall Clock",
+  "author": "devilqube",
+  "source": "https://freesound.org/s/370337/"
+ },
+ {
+  "file": "home/clock_tick_3.ogg",
+  "name": "clock_tick",
+  "type": "ambience",
+  "seconds": 28.0,
+  "license": "CC0",
+  "title": "Clock ticking.wav",
+  "author": "ZoeVixen",
+  "source": "https://freesound.org/s/417593/"
+ },
+ {
+  "file": "home/cards_shuffle_1.ogg",
+  "name": "cards_shuffle",
+  "type": "effect",
+  "seconds": 5.1,
+  "license": "CC0",
+  "title": "Shuffling cards (riffle) 03.WAV",
+  "author": "VKProduktion",
+  "source": "https://freesound.org/s/217503/"
+ },
+ {
+  "file": "home/cards_shuffle_2.ogg",
+  "name": "cards_shuffle",
+  "type": "effect",
+  "seconds": 1.8,
+  "license": "CC0",
+  "title": "Card shuffling.mp3",
+  "author": "SomeoneCool14",
+  "source": "https://freesound.org/s/423767/"
+ },
+ {
+  "file": "home/card_place_1.ogg",
+  "name": "card_place",
+  "type": "effect",
+  "seconds": 2.4,
+  "license": "CC0",
+  "title": "deck of cards.wav",
+  "author": "hmilleo",
+  "source": "https://freesound.org/s/412550/"
+ },
+ {
+  "file": "home/card_place_2.ogg",
+  "name": "card_place",
+  "type": "effect",
+  "seconds": 0.3,
+  "license": "CC0",
+  "title": "mix deck",
+  "author": "nettimato",
+  "source": "https://freesound.org/s/350879/"
+ },
+ {
+  "file": "home/chair_creak_1.ogg",
+  "name": "chair_creak",
+  "type": "effect",
+  "seconds": 6.8,
+  "license": "CC0",
+  "title": "CHAIR,_WOODEN_SQUEAKS2.wav",
+  "author": "rightpurdy",
+  "source": "https://freesound.org/s/159645/"
+ },
+ {
+  "file": "home/chair_creak_2.ogg",
+  "name": "chair_creak",
+  "type": "effect",
+  "seconds": 7.8,
+  "license": "CC0",
+  "title": "Squeaky Chair 2 - multiple squeaks.mp3",
+  "author": "antwash",
+  "source": "https://freesound.org/s/118570/"
+ },
+ {
+  "file": "home/keys_1.ogg",
+  "name": "keys",
+  "type": "effect",
+  "seconds": 7.0,
+  "license": "CC0",
+  "title": "Keys Jangle (Close)",
+  "author": "dslrguide",
+  "source": "https://freesound.org/s/321476/"
+ },
+ {
+  "file": "home/keys_2.ogg",
+  "name": "keys",
+  "type": "effect",
+  "seconds": 5.1,
+  "license": "CC0",
+  "title": "Keys.wav",
+  "author": "romulofs",
+  "source": "https://freesound.org/s/127558/"
+ },
+ {
+  "file": "home/drawer_1.ogg",
+  "name": "drawer",
+  "type": "effect",
+  "seconds": 5.8,
+  "license": "CC0",
+  "title": "Wooden drawer in old kitchen cabinet opening and closing",
+  "author": "Davor",
+  "source": "https://freesound.org/s/383157/"
+ },
+ {
+  "file": "home/drawer_2.ogg",
+  "name": "drawer",
+  "type": "effect",
+  "seconds": 4.1,
+  "license": "CC0",
+  "title": "Wooden_Drawer_open_close_1 (of 2)",
+  "author": "Rudmer_Rotteveel",
+  "source": "https://freesound.org/s/364106/"
+ },
+ {
+  "file": "home/cutlery_1.ogg",
+  "name": "cutlery",
+  "type": "effect",
+  "seconds": 1.1,
+  "license": "CC0",
+  "title": "plate.wav",
+  "author": "Closetwalrus",
+  "source": "https://freesound.org/s/370298/"
+ },
+ {
+  "file": "home/cutlery_2.ogg",
+  "name": "cutlery",
+  "type": "effect",
+  "seconds": 1.4,
+  "license": "CC0",
+  "title": "plate with cutlery.wav",
+  "author": "hinzebeat",
+  "source": "https://freesound.org/s/275585/"
+ },
+ {
+  "file": "home/cat_purr_1.ogg",
+  "name": "cat_purr",
+  "type": "ambience",
+  "seconds": 18.3,
+  "license": "CC0",
+  "title": "Mozza the cat (purring close mic.)",
+  "author": "pitchtwit",
+  "source": "https://freesound.org/s/182854/"
+ },
+ {
+  "file": "home/cat_purr_2.ogg",
+  "name": "cat_purr",
+  "type": "ambience",
+  "seconds": 14.8,
+  "license": "CC0",
+  "title": "Cat purring",
+  "author": "locontrario23",
+  "source": "https://freesound.org/s/395918/"
+ },
+ {
+  "file": "home/cat_meow_1.ogg",
+  "name": "cat_meow",
+  "type": "effect",
+  "seconds": 1.3,
+  "license": "CC0",
+  "title": "Cat Meowing.mp3",
+  "author": "thearxx08",
+  "source": "https://freesound.org/s/333916/"
+ },
+ {
+  "file": "home/cat_meow_2.ogg",
+  "name": "cat_meow",
+  "type": "effect",
+  "seconds": 1.9,
+  "license": "CC0",
+  "title": "meow.wav",
+  "author": "UncleSigmund",
+  "source": "https://freesound.org/s/118522/"
+ },
+ {
+  "file": "home/dog_whine_1.ogg",
+  "name": "dog_whine",
+  "type": "effect",
+  "seconds": 8.3,
+  "license": "CC0",
+  "title": "Dog Whine 2.wav",
+  "author": "esperri",
+  "source": "https://freesound.org/s/118967/"
+ },
+ {
+  "file": "home/dog_whine_2.ogg",
+  "name": "dog_whine",
+  "type": "effect",
+  "seconds": 1.6,
+  "license": "CC0",
+  "title": "Dog Whine 3.wav",
+  "author": "esperri",
+  "source": "https://freesound.org/s/118968/"
+ },
+ {
+  "file": "home/dog_growl_1.ogg",
+  "name": "dog_growl",
+  "type": "effect",
+  "seconds": 13.0,
+  "license": "CC0",
+  "title": "my dog growling.wav",
+  "author": "akiuee",
+  "source": "https://freesound.org/s/337167/"
+ },
+ {
+  "file": "home/dog_growl_2.ogg",
+  "name": "dog_growl",
+  "type": "effect",
+  "seconds": 1.3,
+  "license": "CC0",
+  "title": "Dog Shih Tzu Growling 03.wav",
+  "author": "Glitchedtones",
+  "source": "https://freesound.org/s/372537/"
+ },
+ {
+  "file": "outside/dog_bark_far_1.ogg",
+  "name": "dog_bark_far",
+  "type": "effect",
+  "seconds": 10.3,
+  "license": "CC0",
+  "title": "distant_dog.wav",
+  "author": "Heigh-hoo",
+  "source": "https://freesound.org/s/54545/"
+ },
+ {
+  "file": "outside/dog_bark_far_2.ogg",
+  "name": "dog_bark_far",
+  "type": "effect",
+  "seconds": 13.1,
+  "license": "CC0",
+  "title": "barking across street.wav",
+  "author": "Yuval",
+  "source": "https://freesound.org/s/196127/"
+ },
+ {
+  "file": "home/radio_static_1.ogg",
+  "name": "radio_static",
+  "type": "ambience",
+  "seconds": 11.0,
+  "license": "CC0",
+  "title": "Noisy LP Start #2",
+  "author": "musicvision31",
+  "source": "https://freesound.org/s/431775/"
+ },
+ {
+  "file": "home/radio_static_2.ogg",
+  "name": "radio_static",
+  "type": "ambience",
+  "seconds": 15.0,
+  "license": "CC0",
+  "title": "Noisy LP Start #1",
+  "author": "musicvision31",
+  "source": "https://freesound.org/s/431776/"
+ },
+ {
+  "file": "home/water_drip_1.ogg",
+  "name": "water_drip",
+  "type": "effect",
+  "seconds": 3.3,
+  "license": "CC0",
+  "title": "Dripping Water.wav",
+  "author": "spookymodem",
+  "source": "https://freesound.org/s/249806/"
+ },
+ {
+  "file": "home/water_drip_2.ogg",
+  "name": "water_drip",
+  "type": "effect",
+  "seconds": 8.3,
+  "license": "CC0",
+  "title": "small water drops",
+  "author": "arseniiv",
+  "source": "https://freesound.org/s/257349/"
+ },
+ {
+  "file": "home/water_drip_3.ogg",
+  "name": "water_drip",
+  "type": "effect",
+  "seconds": 28.0,
+  "license": "CC0",
+  "title": "water dripping from gutter to gutter.aiff",
+  "author": "jc144940",
+  "source": "https://freesound.org/s/180949/"
+ },
+ {
+  "file": "home/fridge_hum_1.ogg",
+  "name": "fridge_hum",
+  "type": "ambience",
+  "seconds": 26.1,
+  "license": "CC0",
+  "title": "Extractor Fan 01.wav",
+  "author": "JarredGibb",
+  "source": "https://freesound.org/s/219491/"
+ },
+ {
+  "file": "home/fridge_hum_2.ogg",
+  "name": "fridge_hum",
+  "type": "ambience",
+  "seconds": 25.1,
+  "license": "CC0",
+  "title": "Retro Fridge",
+  "author": "Snake16547",
+  "source": "https://freesound.org/s/433998/"
+ },
+ {
+  "file": "doors/door_creak_1.ogg",
+  "name": "door_creak",
+  "type": "effect",
+  "seconds": 3.1,
+  "license": "CC0",
+  "title": "Wooden Door Squeaking Opened Slowly 3.aif",
+  "author": "RutgerMuller",
+  "source": "https://freesound.org/s/104096/"
+ },
+ {
+  "file": "doors/door_creak_2.ogg",
+  "name": "door_creak",
+  "type": "effect",
+  "seconds": 4.6,
+  "license": "CC0",
+  "title": "creaky wooden door.ogg",
+  "author": "adharca",
+  "source": "https://freesound.org/s/275471/"
+ },
+ {
+  "file": "doors/door_creak_3.ogg",
+  "name": "door_creak",
+  "type": "effect",
+  "seconds": 3.1,
+  "license": "CC0",
+  "title": "Wooden door creaking",
+  "author": "TheBuilder15",
+  "source": "https://freesound.org/s/367052/"
+ },
+ {
+  "file": "doors/door_close_1.ogg",
+  "name": "door_close",
+  "type": "effect",
+  "seconds": 1.9,
+  "license": "CC0",
+  "title": "Door Closing.wav",
+  "author": "mlsulli",
+  "source": "https://freesound.org/s/234857/"
+ },
+ {
+  "file": "doors/door_close_2.ogg",
+  "name": "door_close",
+  "type": "effect",
+  "seconds": 1.0,
+  "license": "CC0",
+  "title": "Door closing.wav",
+  "author": "cosmodust",
+  "source": "https://freesound.org/s/402523/"
+ },
+ {
+  "file": "doors/door_slam_1.ogg",
+  "name": "door_slam",
+  "type": "effect",
+  "seconds": 1.2,
+  "license": "CC0",
+  "title": "Front door slam.flac",
+  "author": "vacuumfan7072",
+  "source": "https://freesound.org/s/421487/"
+ },
+ {
+  "file": "doors/door_slam_2.ogg",
+  "name": "door_slam",
+  "type": "effect",
+  "seconds": 0.8,
+  "license": "CC0",
+  "title": "doorslamm_1-2.aif",
+  "author": "wogelife",
+  "source": "https://freesound.org/s/52154/"
+ },
+ {
+  "file": "doors/door_knock_1.ogg",
+  "name": "door_knock",
+  "type": "effect",
+  "seconds": 5.4,
+  "license": "CC0",
+  "title": "ShortDoorKnocking.WAV",
+  "author": "LadyAni",
+  "source": "https://freesound.org/s/431745/"
+ },
+ {
+  "file": "doors/door_knock_2.ogg",
+  "name": "door_knock",
+  "type": "effect",
+  "seconds": 2.1,
+  "license": "CC0",
+  "title": "Knocking on a wooden door",
+  "author": "Ph4n10m",
+  "source": "https://freesound.org/s/420735/"
+ },
+ {
+  "file": "doors/door_handle_1.ogg",
+  "name": "door_handle",
+  "type": "effect",
+  "seconds": 1.7,
+  "license": "CC0",
+  "title": "Rattling door",
+  "author": "alegemaate",
+  "source": "https://freesound.org/s/364682/"
+ },
+ {
+  "file": "doors/door_handle_2.ogg",
+  "name": "door_handle",
+  "type": "effect",
+  "seconds": 2.7,
+  "license": "CC0",
+  "title": "Door Opening and Squeaking",
+  "author": "phatcorns",
+  "source": "https://freesound.org/s/250103/"
+ },
+ {
+  "file": "doors/door_lock_1.ogg",
+  "name": "door_lock",
+  "type": "effect",
+  "seconds": 2.6,
+  "license": "CC0",
+  "title": "Unlocking Door.mp3",
+  "author": "Coonick",
+  "source": "https://freesound.org/s/235661/"
+ },
+ {
+  "file": "doors/door_lock_2.ogg",
+  "name": "door_lock",
+  "type": "effect",
+  "seconds": 3.4,
+  "license": "CC0",
+  "title": "steel_door_opened_with_keys_record20151219023838.mp3",
+  "author": "growlerr",
+  "source": "https://freesound.org/s/333035/"
+ },
+ {
+  "file": "doors/doorbell_old_1.ogg",
+  "name": "doorbell_old",
+  "type": "effect",
+  "seconds": 2.0,
+  "license": "CC0",
+  "title": "Doorbell9.wav",
+  "author": "FrogPrince79",
+  "source": "https://freesound.org/s/223671/"
+ },
+ {
+  "file": "doors/doorbell_old_2.ogg",
+  "name": "doorbell_old",
+  "type": "effect",
+  "seconds": 3.3,
+  "license": "CC0",
+  "title": "Doorbell11.wav",
+  "author": "FrogPrince79",
+  "source": "https://freesound.org/s/223672/"
+ },
+ {
+  "file": "doors/window_open_1.ogg",
+  "name": "window_open",
+  "type": "effect",
+  "seconds": 2.9,
+  "license": "CC0",
+  "title": "Window Sound Effects 2.WAV",
+  "author": "RutgerMuller",
+  "source": "https://freesound.org/s/51049/"
+ },
+ {
+  "file": "steps/steps_stairs_1.ogg",
+  "name": "steps_stairs",
+  "type": "effect",
+  "seconds": 13.5,
+  "license": "CC0",
+  "title": "creaky_Stairs.wav",
+  "author": "vacuumfan7072",
+  "source": "https://freesound.org/s/265754/"
+ },
+ {
+  "file": "steps/steps_stairs_2.ogg",
+  "name": "steps_stairs",
+  "type": "effect",
+  "seconds": 9.0,
+  "license": "CC0",
+  "title": "Foley_Walking_down_stairs.wav",
+  "author": "tec studios",
+  "source": "https://freesound.org/s/354061/"
+ },
+ {
+  "file": "steps/steps_snow_1.ogg",
+  "name": "steps_snow",
+  "type": "effect",
+  "seconds": 6.7,
+  "license": "CC0",
+  "title": "Walking on Snow ",
+  "author": "mamos2",
+  "source": "https://freesound.org/s/262699/"
+ },
+ {
+  "file": "steps/steps_snow_2.ogg",
+  "name": "steps_snow",
+  "type": "effect",
+  "seconds": 6.3,
+  "license": "CC0",
+  "title": "Walk Snow",
+  "author": "alegemaate",
+  "source": "https://freesound.org/s/231852/"
+ },
+ {
+  "file": "steps/steps_snow_3.ogg",
+  "name": "steps_snow",
+  "type": "effect",
+  "seconds": 6.5,
+  "license": "CC0",
+  "title": "walking in the deep snow",
+  "author": "13F_Panska_Petruzelova_Anna",
+  "source": "https://freesound.org/s/379212/"
+ },
+ {
+  "file": "steps/steps_gravel_1.ogg",
+  "name": "steps_gravel",
+  "type": "effect",
+  "seconds": 6.8,
+  "license": "CC0",
+  "title": "footsteps over dry leaves .WAV",
+  "author": "jesusXXX",
+  "source": "https://freesound.org/s/259697/"
+ },
+ {
+  "file": "steps/steps_gravel_2.ogg",
+  "name": "steps_gravel",
+  "type": "effect",
+  "seconds": 9.0,
+  "license": "CC0",
+  "title": "Footsteps_On_Rough_Gravel.wav",
+  "author": "purplewalrus23",
+  "source": "https://freesound.org/s/267499/"
+ },
+ {
+  "file": "steps/floor_creak_1.ogg",
+  "name": "floor_creak",
+  "type": "effect",
+  "seconds": 2.6,
+  "license": "CC0",
+  "title": "floorboards creaking",
+  "author": "stondi",
+  "source": "https://freesound.org/s/248258/"
+ },
+ {
+  "file": "steps/floor_creak_2.ogg",
+  "name": "floor_creak",
+  "type": "effect",
+  "seconds": 6.5,
+  "license": "CC0",
+  "title": "Big door creak.wav",
+  "author": "jemburyturner",
+  "source": "https://freesound.org/s/273466/"
+ },
+ {
+  "file": "outside/wind_howl_1.ogg",
+  "name": "wind_howl",
+  "type": "ambience",
+  "seconds": 24.9,
+  "license": "CC0",
+  "title": "Wind_Heulen_Wind howling_2.mp3",
+  "author": "Jeffreys2",
+  "source": "https://freesound.org/s/327771/"
+ },
+ {
+  "file": "outside/wind_howl_2.ogg",
+  "name": "wind_howl",
+  "type": "ambience",
+  "seconds": 11.2,
+  "license": "CC0",
+  "title": "wind_howling_01.wav",
+  "author": "Fasolt",
+  "source": "https://freesound.org/s/113173/"
+ },
+ {
+  "file": "outside/wind_soft_1.ogg",
+  "name": "wind_soft",
+  "type": "ambience",
+  "seconds": 11.2,
+  "license": "CC0",
+  "title": "light wind blowing.WAV",
+  "author": "TaySwiftie13",
+  "source": "https://freesound.org/s/165345/"
+ },
+ {
+  "file": "outside/rain_window_1.ogg",
+  "name": "rain_window",
+  "type": "ambience",
+  "seconds": 26.0,
+  "license": "CC0",
+  "title": "rain - gutter - outside laudry room window.wav",
+  "author": "Anthousai",
+  "source": "https://freesound.org/s/398742/"
+ },
+ {
+  "file": "outside/rain_window_2.ogg",
+  "name": "rain_window",
+  "type": "ambience",
+  "seconds": 20.0,
+  "license": "CC0",
+  "title": "rain against window",
+  "author": "bastipictures",
+  "source": "https://freesound.org/s/243774/"
+ },
+ {
+  "file": "outside/rain_soft_1.ogg",
+  "name": "rain_soft",
+  "type": "ambience",
+  "seconds": 22.2,
+  "license": "CC0",
+  "title": "Light Rainfall.mp3",
+  "author": "Yin_Yang_Jake007",
+  "source": "https://freesound.org/s/416961/"
+ },
+ {
+  "file": "outside/rain_soft_2.ogg",
+  "name": "rain_soft",
+  "type": "ambience",
+  "seconds": 17.0,
+  "license": "CC0",
+  "title": "Light rain and birds",
+  "author": "CraigSnedeker",
+  "source": "https://freesound.org/s/192439/"
+ },
+ {
+  "file": "outside/thunder_far_1.ogg",
+  "name": "thunder_far",
+  "type": "effect",
+  "seconds": 16.6,
+  "license": "CC0",
+  "title": "6th May 2013 distant thunder",
+  "author": "csengeri",
+  "source": "https://freesound.org/s/187772/"
+ },
+ {
+  "file": "outside/thunder_far_2.ogg",
+  "name": "thunder_far",
+  "type": "effect",
+  "seconds": 13.7,
+  "license": "CC0",
+  "title": "Distant Thunder isolated.wav",
+  "author": "dr19",
+  "source": "https://freesound.org/s/414064/"
+ },
+ {
+  "file": "outside/thunder_close_1.ogg",
+  "name": "thunder_close",
+  "type": "effect",
+  "seconds": 21.6,
+  "license": "CC0",
+  "title": "Thunder clap # 1.wav",
+  "author": "the_yura",
+  "source": "https://freesound.org/s/240230/"
+ },
+ {
+  "file": "outside/thunder_close_2.ogg",
+  "name": "thunder_close",
+  "type": "effect",
+  "seconds": 18.5,
+  "license": "CC0",
+  "title": "Thunder clap # 2.wav",
+  "author": "the_yura",
+  "source": "https://freesound.org/s/240229/"
+ },
+ {
+  "file": "outside/night_crickets_1.ogg",
+  "name": "night_crickets",
+  "type": "ambience",
+  "seconds": 15.6,
+  "license": "CC0",
+  "title": "crickets",
+  "author": "FreethinkerAnon",
+  "source": "https://freesound.org/s/129678/"
+ },
+ {
+  "file": "outside/night_crickets_2.ogg",
+  "name": "night_crickets",
+  "type": "ambience",
+  "seconds": 14.4,
+  "license": "CC0",
+  "title": "Bugs at night Kauai.wav",
+  "author": "tec studios",
+  "source": "https://freesound.org/s/222640/"
+ },
+ {
+  "file": "outside/owl_1.ogg",
+  "name": "owl",
+  "type": "effect",
+  "seconds": 5.7,
+  "license": "CC0",
+  "title": "Owl Hooting.mp3",
+  "author": "howebzar",
+  "source": "https://freesound.org/s/415153/"
+ },
+ {
+  "file": "outside/owl_2.ogg",
+  "name": "owl",
+  "type": "effect",
+  "seconds": 8.0,
+  "license": "CC0",
+  "title": "Owl Hooting with far away dog barking",
+  "author": "gfrog",
+  "source": "https://freesound.org/s/159726/"
+ },
+ {
+  "file": "outside/wolf_howl_1.ogg",
+  "name": "wolf_howl",
+  "type": "effect",
+  "seconds": 6.0,
+  "license": "CC0",
+  "title": "MonoWolves3.wav",
+  "author": "JohnLaVine333",
+  "source": "https://freesound.org/s/220104/"
+ },
+ {
+  "file": "outside/wolf_howl_2.ogg",
+  "name": "wolf_howl",
+  "type": "effect",
+  "seconds": 3.2,
+  "license": "CC0",
+  "title": "wolf1.wav",
+  "author": "genel",
+  "source": "https://freesound.org/s/399184/"
+ },
+ {
+  "file": "outside/church_bell_1.ogg",
+  "name": "church_bell",
+  "type": "effect",
+  "seconds": 20.0,
+  "license": "CC0",
+  "title": "Churchbell 2",
+  "author": "derjuli",
+  "source": "https://freesound.org/s/426216/"
+ },
+ {
+  "file": "outside/church_bell_2.ogg",
+  "name": "church_bell",
+  "type": "effect",
+  "seconds": 16.3,
+  "license": "CC0",
+  "title": "church_bell.wav",
+  "author": "suonidigenova",
+  "source": "https://freesound.org/s/55044/"
+ },
+ {
+  "file": "outside/train_night_1.ogg",
+  "name": "train_night",
+  "type": "ambience",
+  "seconds": 19.0,
+  "license": "CC0",
+  "title": "Train Pass By.wav",
+  "author": "DjangoAltona",
+  "source": "https://freesound.org/s/103025/"
+ },
+ {
+  "file": "outside/tree_creak_1.ogg",
+  "name": "tree_creak",
+  "type": "effect",
+  "seconds": 16.0,
+  "license": "CC0",
+  "title": "tree_creak_06.wav",
+  "author": "Department64",
+  "source": "https://freesound.org/s/95264/"
+ },
+ {
+  "file": "outside/forest_night_1.ogg",
+  "name": "forest_night",
+  "type": "ambience",
+  "seconds": 24.4,
+  "license": "CC0",
+  "title": "Quiet Forest Ambience from Underneath Overhang",
+  "author": "Yoyodaman234",
+  "source": "https://freesound.org/s/348830/"
+ },
+ {
+  "file": "body/breath_scared_1.ogg",
+  "name": "breath_scared",
+  "type": "effect",
+  "seconds": 6.6,
+  "license": "CC0",
+  "title": "Girl_Gasp_Heavy_Breathing.wav",
+  "author": "tcrocker68",
+  "source": "https://freesound.org/s/235586/"
+ },
+ {
+  "file": "body/breath_scared_2.ogg",
+  "name": "breath_scared",
+  "type": "effect",
+  "seconds": 16.2,
+  "license": "CC0",
+  "title": "Frightened Breathing.aiff",
+  "author": "nickrave",
+  "source": "https://freesound.org/s/112557/"
+ },
+ {
+  "file": "body/breath_slow_1.ogg",
+  "name": "breath_slow",
+  "type": "effect",
+  "seconds": 9.4,
+  "license": "CC0",
+  "title": "Male_Slow_Breathing_01",
+  "author": "Artmasterrich",
+  "source": "https://freesound.org/s/345459/"
+ },
+ {
+  "file": "body/whisper_1.ogg",
+  "name": "whisper",
+  "type": "effect",
+  "seconds": 11.8,
+  "license": "CC0",
+  "title": "Four_Voices_Whispering_5.wav",
+  "author": "geoneo0",
+  "source": "https://freesound.org/s/193808/"
+ },
+ {
+  "file": "body/whisper_2.ogg",
+  "name": "whisper",
+  "type": "effect",
+  "seconds": 12.8,
+  "license": "CC0",
+  "title": "Four_Voices_Whispering_4_wEcho.wav",
+  "author": "geoneo0",
+  "source": "https://freesound.org/s/193815/"
+ },
+ {
+  "file": "body/sigh_1.ogg",
+  "name": "sigh",
+  "type": "effect",
+  "seconds": 2.7,
+  "license": "CC0",
+  "title": "Sigh_3_Male_Deep",
+  "author": "Drkvixn91",
+  "source": "https://freesound.org/s/318087/"
+ },
+ {
+  "file": "body/sigh_2.ogg",
+  "name": "sigh",
+  "type": "effect",
+  "seconds": 2.7,
+  "license": "CC0",
+  "title": "Sigh_3_Male",
+  "author": "Drkvixn91",
+  "source": "https://freesound.org/s/318088/"
+ },
+ {
+  "file": "body/gasp_1.ogg",
+  "name": "gasp",
+  "type": "effect",
+  "seconds": 1.1,
+  "license": "CC0",
+  "title": "Gasp 5.wav",
+  "author": "jayfrosting",
+  "source": "https://freesound.org/s/333402/"
+ },
+ {
+  "file": "body/gasp_2.ogg",
+  "name": "gasp",
+  "type": "effect",
+  "seconds": 0.3,
+  "license": "CC0",
+  "title": "Young male gasping, surprised/startled",
+  "author": "dbbaker01",
+  "source": "https://freesound.org/s/397982/"
+ },
+ {
+  "file": "body/cough_old_1.ogg",
+  "name": "cough_old",
+  "type": "effect",
+  "seconds": 2.9,
+  "license": "CC0",
+  "title": "Man Coughing",
+  "author": "ckvoiceover",
+  "source": "https://freesound.org/s/401334/"
+ },
+ {
+  "file": "body/cough_old_2.ogg",
+  "name": "cough_old",
+  "type": "effect",
+  "seconds": 3.6,
+  "license": "CC0",
+  "title": "Breathless Coughing_2",
+  "author": "Drkvixn91",
+  "source": "https://freesound.org/s/317439/"
+ },
+ {
+  "file": "horror/hit_deep_1.ogg",
+  "name": "hit_deep",
+  "type": "effect",
+  "seconds": 4.3,
+  "license": "CC0",
+  "title": "Big impact.wav",
+  "author": "AudioPapkin",
+  "source": "https://freesound.org/s/430977/"
+ },
+ {
+  "file": "horror/hit_deep_2.ogg",
+  "name": "hit_deep",
+  "type": "effect",
+  "seconds": 1.6,
+  "license": "CC0",
+  "title": "Boom_C_06",
+  "author": "cabled_mess",
+  "source": "https://freesound.org/s/350977/"
+ },
+ {
+  "file": "horror/strings_creepy_1.ogg",
+  "name": "strings_creepy",
+  "type": "effect",
+  "seconds": 1.5,
+  "license": "CC0",
+  "title": "violinDanger.wav",
+  "author": "Wagna",
+  "source": "https://freesound.org/s/325987/"
+ },
+ {
+  "file": "horror/strings_creepy_2.ogg",
+  "name": "strings_creepy",
+  "type": "effect",
+  "seconds": 8.7,
+  "license": "CC0",
+  "title": "Crazy Violin.wav",
+  "author": "Timpan",
+  "source": "https://freesound.org/s/170592/"
+ },
+ {
+  "file": "horror/metal_scrape_1.ogg",
+  "name": "metal_scrape",
+  "type": "effect",
+  "seconds": 4.2,
+  "license": "CC0",
+  "title": "Metallic_Scraping_Broad_Strokes.wav",
+  "author": "mickyman5000",
+  "source": "https://freesound.org/s/340522/"
+ },
+ {
+  "file": "horror/metal_scrape_2.ogg",
+  "name": "metal_scrape",
+  "type": "effect",
+  "seconds": 7.3,
+  "license": "CC0",
+  "title": "Fork scraping metal 3",
+  "author": "humanoide7000",
+  "source": "https://freesound.org/s/328525/"
+ },
+ {
+  "file": "horror/ghost_moan_1.ogg",
+  "name": "ghost_moan",
+  "type": "effect",
+  "seconds": 11.9,
+  "license": "CC0",
+  "title": "ghost.wav",
+  "author": "rainbowdasheve",
+  "source": "https://freesound.org/s/239946/"
+ },
+ {
+  "file": "horror/ghost_moan_2.ogg",
+  "name": "ghost_moan",
+  "type": "effect",
+  "seconds": 4.8,
+  "license": "CC0",
+  "title": "Eerie Wind",
+  "author": "BenjaminNelan",
+  "source": "https://freesound.org/s/410369/"
+ },
+ {
+  "file": "outside/children_far_1.ogg",
+  "name": "children_far",
+  "type": "ambience",
+  "seconds": 22.1,
+  "license": "CC0",
+  "title": "children distant.wav",
+  "author": "cognito perceptu",
+  "source": "https://freesound.org/s/84359/"
+ },
+ {
+  "file": "outside/carousel_1.ogg",
+  "name": "carousel",
+  "type": "effect",
+  "seconds": 8.2,
+  "license": "CC0",
+  "title": "OrganLoop.ogg",
+  "author": "MisterTood",
+  "source": "https://freesound.org/s/9320/"
+ },
+ {
+  "file": "home/paper_rustle_1.ogg",
+  "name": "paper_rustle",
+  "type": "effect",
+  "seconds": 11.0,
+  "license": "CC0",
+  "title": "Letter Opening1.wav",
+  "author": "achase4u",
+  "source": "https://freesound.org/s/341805/"
+ },
+ {
+  "file": "home/paper_rustle_2.ogg",
+  "name": "paper_rustle",
+  "type": "effect",
+  "seconds": 4.8,
+  "license": "CC0",
+  "title": "paper_crumpling.wav",
+  "author": "vibe_crc",
+  "source": "https://freesound.org/s/59878/"
+ },
+ {
+  "file": "home/pen_write_1.ogg",
+  "name": "pen_write",
+  "type": "effect",
+  "seconds": 17.2,
+  "license": "CC0",
+  "title": "Writing with pencil 1",
+  "author": "fthgurdy",
+  "source": "https://freesound.org/s/376704/"
+ },
+ {
+  "file": "home/pen_write_2.ogg",
+  "name": "pen_write",
+  "type": "effect",
+  "seconds": 17.1,
+  "license": "CC0",
+  "title": "Writing On Paper.wav",
+  "author": "rivernile7",
+  "source": "https://freesound.org/s/234016/"
+ },
+ {
+  "file": "home/book_close_1.ogg",
+  "name": "book_close",
+  "type": "effect",
+  "seconds": 0.8,
+  "license": "CC0",
+  "title": "Notebook close",
+  "author": "Kukensius",
+  "source": "https://freesound.org/s/320456/"
+ },
+ {
+  "file": "home/book_page_1.ogg",
+  "name": "book_page",
+  "type": "effect",
+  "seconds": 1.8,
+  "license": "CC0",
+  "title": "PageRustle",
+  "author": "Tomoyo Ichijouji",
+  "source": "https://freesound.org/s/211246/"
+ },
+ {
+  "file": "home/book_page_2.ogg",
+  "name": "book_page",
+  "type": "effect",
+  "seconds": 3.5,
+  "license": "CC0",
+  "title": "newspaper_open_point.wav",
+  "author": "rambler52",
+  "source": "https://freesound.org/s/332112/"
+ },
+ {
+  "file": "home/curtain_1.ogg",
+  "name": "curtain",
+  "type": "effect",
+  "seconds": 1.2,
+  "license": "CC0",
+  "title": "SHOWER CURTAIN SLIDING.wav",
+  "author": "metrostock99",
+  "source": "https://freesound.org/s/345102/"
+ },
+ {
+  "file": "home/cloth_rustle_1.ogg",
+  "name": "cloth_rustle",
+  "type": "effect",
+  "seconds": 9.7,
+  "license": "CC0",
+  "title": "flapping cloth.wav",
+  "author": "memuse",
+  "source": "https://freesound.org/s/280205/"
+ },
+ {
+  "file": "home/light_switch_1.ogg",
+  "name": "light_switch",
+  "type": "effect",
+  "seconds": 2.3,
+  "license": "CC0",
+  "title": "pressing a light toggle switch",
+  "author": "hintringer",
+  "source": "https://freesound.org/s/249931/"
+ },
+ {
+  "file": "home/light_switch_2.ogg",
+  "name": "light_switch",
+  "type": "effect",
+  "seconds": 0.2,
+  "license": "CC0",
+  "title": "click.wav",
+  "author": "Reitanna",
+  "source": "https://freesound.org/s/242866/"
+ },
+ {
+  "file": "home/lamp_buzz_1.ogg",
+  "name": "lamp_buzz",
+  "type": "ambience",
+  "seconds": 8.4,
+  "license": "CC0",
+  "title": "Electricity 1",
+  "author": "PureAudioNinja",
+  "source": "https://freesound.org/s/341609/"
+ },
+ {
+  "file": "home/lamp_buzz_2.ogg",
+  "name": "lamp_buzz",
+  "type": "ambience",
+  "seconds": 3.8,
+  "license": "CC0",
+  "title": "Electricity 4",
+  "author": "PureAudioNinja",
+  "source": "https://freesound.org/s/341612/"
+ },
+ {
+  "file": "outside/crow_1.ogg",
+  "name": "crow",
+  "type": "effect",
+  "seconds": 12.7,
+  "license": "CC0",
+  "title": "Raven many.mp3",
+  "author": "Bidone",
+  "source": "https://freesound.org/s/69575/"
+ },
+ {
+  "file": "outside/crow_2.ogg",
+  "name": "crow",
+  "type": "effect",
+  "seconds": 6.9,
+  "license": "CC0",
+  "title": "Raven 2.mp3",
+  "author": "Bidone",
+  "source": "https://freesound.org/s/67356/"
+ },
+ {
+  "file": "outside/crow_3.ogg",
+  "name": "crow",
+  "type": "effect",
+  "seconds": 2.0,
+  "license": "CC0",
+  "title": "Raven.mp3",
+  "author": "Bidone",
+  "source": "https://freesound.org/s/66763/"
+ },
+ {
+  "file": "steps/steps_wood_1.ogg",
+  "name": "steps_wood",
+  "type": "effect",
+  "seconds": 9.1,
+  "license": "CC0",
+  "title": "footsteps wooden dock low boomy.wav",
+  "author": "lwdickens",
+  "source": "https://freesound.org/s/275252/"
+ },
+ {
+  "file": "steps/steps_wood_2.ogg",
+  "name": "steps_wood",
+  "type": "effect",
+  "seconds": 10.8,
+  "license": "CC0",
+  "title": "walking_footsteps_tennis_shoes_tile_floor_6.wav",
+  "author": "daboy291",
+  "source": "https://freesound.org/s/138060/"
+ },
+ {
+  "file": "horror/gong_low_1.ogg",
+  "name": "gong_low",
+  "type": "effect",
+  "seconds": 21.9,
+  "license": "CC0",
+  "title": "Gong_Hits_slow.wav",
+  "author": "jcdecha",
+  "source": "https://freesound.org/s/235459/"
+ },
+ {
+  "file": "horror/gong_low_2.ogg",
+  "name": "gong_low",
+  "type": "effect",
+  "seconds": 10.3,
+  "license": "CC0",
+  "title": "gong bash high resonance",
+  "author": "hiddenpersuader",
+  "source": "https://freesound.org/s/155462/"
+ },
+ {
+  "file": "outside/wind_window_1.ogg",
+  "name": "wind_window",
+  "type": "ambience",
+  "seconds": 7.9,
+  "license": "CC0",
+  "title": "WindWhistle1.wav",
+  "author": "ciaranm758",
+  "source": "https://freesound.org/s/422866/"
+ },
+ {
+  "file": "outside/wind_window_2.ogg",
+  "name": "wind_window",
+  "type": "ambience",
+  "seconds": 7.9,
+  "license": "CC0",
+  "title": "WindWhistleReverb2.wav",
+  "author": "ciaranm758",
+  "source": "https://freesound.org/s/422863/"
+ },
+ {
+  "file": "outside/blizzard_1.ogg",
+  "name": "blizzard",
+  "type": "ambience",
+  "seconds": 14.7,
+  "license": "CC0",
+  "title": "Wind_Arctic_Storm_Breeze-004.wav",
+  "author": "erothebest",
+  "source": "https://freesound.org/s/407010/"
+ },
+ {
+  "file": "outside/blizzard_2.ogg",
+  "name": "blizzard",
+  "type": "ambience",
+  "seconds": 13.8,
+  "license": "CC0",
+  "title": "Wind_Arctic_Storm_Breeze-002.wav",
+  "author": "erothebest",
+  "source": "https://freesound.org/s/407012/"
+ },
+ {
+  "file": "outside/water_lake_1.ogg",
+  "name": "water_lake",
+  "type": "ambience",
+  "seconds": 23.4,
+  "license": "CC0",
+  "title": "060516 lake biwa.mp3",
+  "author": "pflanigan",
+  "source": "https://freesound.org/s/390287/"
+ },
+ {
+  "file": "outside/water_lake_2.ogg",
+  "name": "water_lake",
+  "type": "ambience",
+  "seconds": 19.9,
+  "license": "CC0",
+  "title": "boat_on_the_dock.wav",
+  "author": "suonidigenova",
+  "source": "https://freesound.org/s/55041/"
+ },
+ {
+  "file": "horror/whoosh_low_1.ogg",
+  "name": "whoosh_low",
+  "type": "effect",
+  "seconds": 3.6,
+  "license": "CC0",
+  "title": "Woosh_Low_Long02.wav",
+  "author": "moogy73",
+  "source": "https://freesound.org/s/425701/"
+ },
+ {
+  "file": "horror/whoosh_low_2.ogg",
+  "name": "whoosh_low",
+  "type": "effect",
+  "seconds": 0.4,
+  "license": "CC0",
+  "title": "Woosh_Low_Short_01.wav",
+  "author": "moogy73",
+  "source": "https://freesound.org/s/425704/"
+ },
+ {
+  "file": "horror/piano_low_1.ogg",
+  "name": "piano_low",
+  "type": "effect",
+  "seconds": 3.6,
+  "license": "CC0",
+  "title": "piano_string_hit_short 1",
+  "author": "Daphne_in_Wonderland",
+  "source": "https://freesound.org/s/148763/"
+ },
+ {
+  "file": "horror/piano_low_2.ogg",
+  "name": "piano_low",
+  "type": "effect",
+  "seconds": 1.5,
+  "license": "CC0",
+  "title": "Piano F.wav",
+  "author": "pinkyfinger",
+  "source": "https://freesound.org/s/68446/"
+ },
+ {
+  "file": "horror/laugh_dark_1.ogg",
+  "name": "laugh_dark",
+  "type": "effect",
+  "seconds": 11.2,
+  "license": "CC0",
+  "title": "Male Dark/Evil Chuckle",
+  "author": "cacti225",
+  "source": "https://freesound.org/s/405613/"
+ },
+ {
+  "file": "horror/laugh_dark_2.ogg",
+  "name": "laugh_dark",
+  "type": "effect",
+  "seconds": 1.7,
+  "license": "CC0",
+  "title": "Evil Laugh 1",
+  "author": "nicksta18",
+  "source": "https://freesound.org/s/353550/"
+ },
+ {
+  "file": "home/clock_chime_1.ogg",
+  "name": "clock_chime",
+  "type": "effect",
+  "seconds": 17.6,
+  "license": "CC0",
+  "title": "Antique fireplace clock bell one strike",
+  "author": "Kinoton",
+  "source": "https://freesound.org/s/347139/"
+ },
+ {
+  "file": "home/clock_chime_2.ogg",
+  "name": "clock_chime",
+  "type": "effect",
+  "seconds": 26.6,
+  "license": "CC0",
+  "title": "Delft chimes 1",
+  "author": "jmdh",
+  "source": "https://freesound.org/s/388310/"
+ },
+ {
+  "file": "home/music_box_wind_1.ogg",
+  "name": "music_box_wind",
+  "type": "effect",
+  "seconds": 4.7,
+  "license": "CC0",
+  "title": "music box - wind up 01.wav",
+  "author": "Anthousai",
+  "source": "https://freesound.org/s/336608/"
+ },
+ {
+  "file": "horror/drone_dark_1.ogg",
+  "name": "drone_dark",
+  "type": "ambience",
+  "seconds": 60.0,
+  "license": "own",
+  "title": "synthesized",
+  "author": "Death Stories",
+  "source": "scripts"
+ },
+ {
+  "file": "horror/drone_dark_2.ogg",
+  "name": "drone_dark",
+  "type": "ambience",
+  "seconds": 60.0,
+  "license": "own",
+  "title": "synthesized",
+  "author": "Death Stories",
+  "source": "scripts"
+ },
+ {
+  "file": "horror/drone_warm_1.ogg",
+  "name": "drone_warm",
+  "type": "ambience",
+  "seconds": 60.0,
+  "license": "own",
+  "title": "synthesized",
+  "author": "Death Stories",
+  "source": "scripts"
+ },
+ {
+  "file": "horror/drone_cold_1.ogg",
+  "name": "drone_cold",
+  "type": "ambience",
+  "seconds": 60.0,
+  "license": "own",
+  "title": "synthesized",
+  "author": "Death Stories",
+  "source": "scripts"
+ },
+ {
+  "file": "body/heartbeat_slow_1.ogg",
+  "name": "heartbeat_slow",
+  "type": "effect",
+  "seconds": 23.5,
+  "license": "own",
+  "title": "synthesized",
+  "author": "Death Stories",
+  "source": "scripts"
+ },
+ {
+  "file": "body/heartbeat_fast_1.ogg",
+  "name": "heartbeat_fast",
+  "type": "effect",
+  "seconds": 23.6,
+  "license": "own",
+  "title": "synthesized",
+  "author": "Death Stories",
+  "source": "scripts"
+ },
+ {
+  "file": "horror/hit_low_1.ogg",
+  "name": "hit_low",
+  "type": "effect",
+  "seconds": 3.3,
+  "license": "own",
+  "title": "synthesized",
+  "author": "Death Stories",
+  "source": "scripts"
+ },
+ {
+  "file": "horror/hit_low_2.ogg",
+  "name": "hit_low",
+  "type": "effect",
+  "seconds": 5.4,
+  "license": "own",
+  "title": "synthesized",
+  "author": "Death Stories",
+  "source": "scripts"
+ },
+ {
+  "file": "horror/hit_soft_1.ogg",
+  "name": "hit_soft",
+  "type": "effect",
+  "seconds": 1.6,
+  "license": "own",
+  "title": "synthesized",
+  "author": "Death Stories",
+  "source": "scripts"
+ },
+ {
+  "file": "horror/riser_slow_1.ogg",
+  "name": "riser_slow",
+  "type": "effect",
+  "seconds": 6.7,
+  "license": "own",
+  "title": "synthesized",
+  "author": "Death Stories",
+  "source": "scripts"
+ }
+]

@@ -1,0 +1,192 @@
+# Sound library
+
+All third-party files are CC0 (public domain, commercial use allowed). `own` = synthesized for this channel.
+
+`index.json` effects and ambiences, `music.json` music. Mixing example: `scripts/demo_sounds.py`.
+
+## Music
+
+- `music/cosy_soul_release.ogg` (уют, 233s) Soul Release by Ruskerdax https://opengameart.org/content/soul-release
+- `music/cosy_another_august.ogg` (уют, 207s) Another August by cynicmusic https://opengameart.org/content/another-august
+- `music/cosy_november_snow.ogg` (уют, 350s) November Snow by cynicmusic https://opengameart.org/content/november-snow
+- `music/sad_esther.ogg` (грусть, 81s) Esther by Kistol https://opengameart.org/content/esther
+- `music/sad_snowfall.ogg` (грусть, 50s) Snowfall by Kistol https://opengameart.org/content/snowfall
+- `music/sad_vampires_piano.ogg` (грусть, 90s) Vampire's Piano by TAD https://opengameart.org/content/vampires-piano
+- `music/sad_emotional_piano.ogg` (грусть, 77s) Emotional Piano by Centurion_of_war https://opengameart.org/content/emotional-piano-0
+- `music/sad_winter_wind.ogg` (грусть, 82s) Winter Wind by wipics https://opengameart.org/content/winter-wind
+- `music/eerie_haunted_beach.ogg` (странно, 160s) Haunted Beach  by SterlingRay https://opengameart.org/content/haunted-beach
+- `music/eerie_goodbye_lullaby.ogg` (странно, 32s) Goodbye Lullaby - Day 4 by Zane Little Music https://opengameart.org/content/goodbye-lullaby-day-4
+- `music/eerie_dream_two.ogg` (странно, 129s) Dream 2 Ambience by TokyoGeisha https://opengameart.org/content/dream-2-ambience
+- `music/eerie_doubts.ogg` (странно, 96s) Doubts by Tsorthan Grove https://opengameart.org/content/doubts
+- `music/eerie_safe_space.ogg` (странно, 148s) Safe Space by Tsorthan Grove https://opengameart.org/content/safe-space-0
+- `music/dark_lost_place.ogg` (страх, 135s) Lost in a bad place (horror ambience loop) by congusbongus https://opengameart.org/content/lost-in-a-bad-place-horror-ambience-loop
+- `music/dark_cavern.ogg` (страх, 120s) Dark Cavern Ambient by Paul Wortmann https://opengameart.org/content/dark-cavern-ambient
+- `music/dark_deeper_caverns.ogg` (страх, 199s) The Deeper Caverns by Tsorthan Grove https://opengameart.org/content/the-deeper-caverns
+- `music/dark_shadows_gather.ogg` (страх, 154s) When the Shadows Gather by Tsorthan Grove https://opengameart.org/content/when-the-shadows-gather
+- `music/dark_cold_silence.ogg` (страх, 355s) Cold Silence by Eponasoft https://opengameart.org/content/cold-silence
+- `music/dark_haunted_memories.ogg` (страх, 44s) Haunted Memories by Umplix https://opengameart.org/content/haunted-memories
+
+## Sounds
+
+- `home/phone_ring_old_1.ogg` effect, 4.9s, rotary phone ring medium.wav by AberNStein (CC0) https://freesound.org/s/274289/
+- `home/phone_ring_old_2.ogg` effect, 7.5s, rotary phone ring long.wav by AberNStein (CC0) https://freesound.org/s/274288/
+- `home/phone_pickup_1.ogg` effect, 0.4s, telephone_hang up_near.wav by _stubb (CC0) https://freesound.org/s/406240/
+- `home/phone_pickup_2.ogg` effect, 4.2s, Telephone_-_Pick_up_hang_up_03_L_Close_R_Distant.wav by othercee (CC0) https://freesound.org/s/273348/
+- `home/kettle_boil_1.ogg` ambience, 9.0s, teakettle.mp3 by kellyconidi (CC0) https://freesound.org/s/218843/
+- `home/kettle_boil_2.ogg` ambience, 10.7s, Kettle Boiling.mp3 by _dc_ (CC0) https://freesound.org/s/203538/
+- `home/kettle_whistle_1.ogg` effect, 27.7s, Tea kettle boiling whistling.wav by sethlind (CC0) https://freesound.org/s/265017/
+- `home/pour_tea_1.ogg` effect, 4.2s, Pouring beer into a glass by edhutschek (CC0) https://freesound.org/s/215634/
+- `home/pour_tea_2.ogg` effect, 4.8s, Pouring water into a metal cup.wav by kristinhamby (CC0) https://freesound.org/s/382635/
+- `home/cup_clink_1.ogg` effect, 1.9s, TeaCup44.wav by ahill86 (CC0) https://freesound.org/s/206171/
+- `home/cup_clink_2.ogg` effect, 0.8s, Tea Cup Clank.wav by RossBell (CC0) https://freesound.org/s/389432/
+- `home/cup_clink_3.ogg` effect, 6.4s, Two Saucers 170504_1507.wav by megashroom (CC0) https://freesound.org/s/391496/
+- `home/fireplace_1.ogg` ambience, 24.5s, fire-crackling.wav by jmehlferber (CC0) https://freesound.org/s/370938/
+- `home/fireplace_2.ogg` ambience, 16.4s, fire_crackling_oven.WAV by Fasolt (CC0) https://freesound.org/s/91114/
+- `home/fireplace_3.ogg` ambience, 15.8s, Crackling Fire.mp3 by SomeoneCool14 (CC0) https://freesound.org/s/419223/
+- `home/match_strike_1.ogg` effect, 2.9s, Lighting A Match OWI.wav by miekyj (CC0) https://freesound.org/s/326463/
+- `home/match_strike_2.ogg` effect, 6.4s, Match lighting 2.wav by Adam_N (CC0) https://freesound.org/s/164672/
+- `home/clock_tick_1.ogg` ambience, 24.0s, Clock Ticking by PhilllChabbb (CC0) https://freesound.org/s/249580/
+- `home/clock_tick_2.ogg` ambience, 28.0s, Ticking Kitchen Wall Clock by devilqube (CC0) https://freesound.org/s/370337/
+- `home/clock_tick_3.ogg` ambience, 28.0s, Clock ticking.wav by ZoeVixen (CC0) https://freesound.org/s/417593/
+- `home/cards_shuffle_1.ogg` effect, 5.1s, Shuffling cards (riffle) 03.WAV by VKProduktion (CC0) https://freesound.org/s/217503/
+- `home/cards_shuffle_2.ogg` effect, 1.8s, Card shuffling.mp3 by SomeoneCool14 (CC0) https://freesound.org/s/423767/
+- `home/card_place_1.ogg` effect, 2.4s, deck of cards.wav by hmilleo (CC0) https://freesound.org/s/412550/
+- `home/card_place_2.ogg` effect, 0.3s, mix deck by nettimato (CC0) https://freesound.org/s/350879/
+- `home/chair_creak_1.ogg` effect, 6.8s, CHAIR,_WOODEN_SQUEAKS2.wav by rightpurdy (CC0) https://freesound.org/s/159645/
+- `home/chair_creak_2.ogg` effect, 7.8s, Squeaky Chair 2 - multiple squeaks.mp3 by antwash (CC0) https://freesound.org/s/118570/
+- `home/keys_1.ogg` effect, 7.0s, Keys Jangle (Close) by dslrguide (CC0) https://freesound.org/s/321476/
+- `home/keys_2.ogg` effect, 5.1s, Keys.wav by romulofs (CC0) https://freesound.org/s/127558/
+- `home/drawer_1.ogg` effect, 5.8s, Wooden drawer in old kitchen cabinet opening and closing by Davor (CC0) https://freesound.org/s/383157/
+- `home/drawer_2.ogg` effect, 4.1s, Wooden_Drawer_open_close_1 (of 2) by Rudmer_Rotteveel (CC0) https://freesound.org/s/364106/
+- `home/cutlery_1.ogg` effect, 1.1s, plate.wav by Closetwalrus (CC0) https://freesound.org/s/370298/
+- `home/cutlery_2.ogg` effect, 1.4s, plate with cutlery.wav by hinzebeat (CC0) https://freesound.org/s/275585/
+- `home/cat_purr_1.ogg` ambience, 18.3s, Mozza the cat (purring close mic.) by pitchtwit (CC0) https://freesound.org/s/182854/
+- `home/cat_purr_2.ogg` ambience, 14.8s, Cat purring by locontrario23 (CC0) https://freesound.org/s/395918/
+- `home/cat_meow_1.ogg` effect, 1.3s, Cat Meowing.mp3 by thearxx08 (CC0) https://freesound.org/s/333916/
+- `home/cat_meow_2.ogg` effect, 1.9s, meow.wav by UncleSigmund (CC0) https://freesound.org/s/118522/
+- `home/dog_whine_1.ogg` effect, 8.3s, Dog Whine 2.wav by esperri (CC0) https://freesound.org/s/118967/
+- `home/dog_whine_2.ogg` effect, 1.6s, Dog Whine 3.wav by esperri (CC0) https://freesound.org/s/118968/
+- `home/dog_growl_1.ogg` effect, 13.0s, my dog growling.wav by akiuee (CC0) https://freesound.org/s/337167/
+- `home/dog_growl_2.ogg` effect, 1.3s, Dog Shih Tzu Growling 03.wav by Glitchedtones (CC0) https://freesound.org/s/372537/
+- `outside/dog_bark_far_1.ogg` effect, 10.3s, distant_dog.wav by Heigh-hoo (CC0) https://freesound.org/s/54545/
+- `outside/dog_bark_far_2.ogg` effect, 13.1s, barking across street.wav by Yuval (CC0) https://freesound.org/s/196127/
+- `home/radio_static_1.ogg` ambience, 11.0s, Noisy LP Start #2 by musicvision31 (CC0) https://freesound.org/s/431775/
+- `home/radio_static_2.ogg` ambience, 15.0s, Noisy LP Start #1 by musicvision31 (CC0) https://freesound.org/s/431776/
+- `home/water_drip_1.ogg` effect, 3.3s, Dripping Water.wav by spookymodem (CC0) https://freesound.org/s/249806/
+- `home/water_drip_2.ogg` effect, 8.3s, small water drops by arseniiv (CC0) https://freesound.org/s/257349/
+- `home/water_drip_3.ogg` effect, 28.0s, water dripping from gutter to gutter.aiff by jc144940 (CC0) https://freesound.org/s/180949/
+- `home/fridge_hum_1.ogg` ambience, 26.1s, Extractor Fan 01.wav by JarredGibb (CC0) https://freesound.org/s/219491/
+- `home/fridge_hum_2.ogg` ambience, 25.1s, Retro Fridge by Snake16547 (CC0) https://freesound.org/s/433998/
+- `doors/door_creak_1.ogg` effect, 3.1s, Wooden Door Squeaking Opened Slowly 3.aif by RutgerMuller (CC0) https://freesound.org/s/104096/
+- `doors/door_creak_2.ogg` effect, 4.6s, creaky wooden door.ogg by adharca (CC0) https://freesound.org/s/275471/
+- `doors/door_creak_3.ogg` effect, 3.1s, Wooden door creaking by TheBuilder15 (CC0) https://freesound.org/s/367052/
+- `doors/door_close_1.ogg` effect, 1.9s, Door Closing.wav by mlsulli (CC0) https://freesound.org/s/234857/
+- `doors/door_close_2.ogg` effect, 1.0s, Door closing.wav by cosmodust (CC0) https://freesound.org/s/402523/
+- `doors/door_slam_1.ogg` effect, 1.2s, Front door slam.flac by vacuumfan7072 (CC0) https://freesound.org/s/421487/
+- `doors/door_slam_2.ogg` effect, 0.8s, doorslamm_1-2.aif by wogelife (CC0) https://freesound.org/s/52154/
+- `doors/door_knock_1.ogg` effect, 5.4s, ShortDoorKnocking.WAV by LadyAni (CC0) https://freesound.org/s/431745/
+- `doors/door_knock_2.ogg` effect, 2.1s, Knocking on a wooden door by Ph4n10m (CC0) https://freesound.org/s/420735/
+- `doors/door_handle_1.ogg` effect, 1.7s, Rattling door by alegemaate (CC0) https://freesound.org/s/364682/
+- `doors/door_handle_2.ogg` effect, 2.7s, Door Opening and Squeaking by phatcorns (CC0) https://freesound.org/s/250103/
+- `doors/door_lock_1.ogg` effect, 2.6s, Unlocking Door.mp3 by Coonick (CC0) https://freesound.org/s/235661/
+- `doors/door_lock_2.ogg` effect, 3.4s, steel_door_opened_with_keys_record20151219023838.mp3 by growlerr (CC0) https://freesound.org/s/333035/
+- `doors/doorbell_old_1.ogg` effect, 2.0s, Doorbell9.wav by FrogPrince79 (CC0) https://freesound.org/s/223671/
+- `doors/doorbell_old_2.ogg` effect, 3.3s, Doorbell11.wav by FrogPrince79 (CC0) https://freesound.org/s/223672/
+- `doors/window_open_1.ogg` effect, 2.9s, Window Sound Effects 2.WAV by RutgerMuller (CC0) https://freesound.org/s/51049/
+- `steps/steps_stairs_1.ogg` effect, 13.5s, creaky_Stairs.wav by vacuumfan7072 (CC0) https://freesound.org/s/265754/
+- `steps/steps_stairs_2.ogg` effect, 9.0s, Foley_Walking_down_stairs.wav by tec studios (CC0) https://freesound.org/s/354061/
+- `steps/steps_snow_1.ogg` effect, 6.7s, Walking on Snow  by mamos2 (CC0) https://freesound.org/s/262699/
+- `steps/steps_snow_2.ogg` effect, 6.3s, Walk Snow by alegemaate (CC0) https://freesound.org/s/231852/
+- `steps/steps_snow_3.ogg` effect, 6.5s, walking in the deep snow by 13F_Panska_Petruzelova_Anna (CC0) https://freesound.org/s/379212/
+- `steps/steps_gravel_1.ogg` effect, 6.8s, footsteps over dry leaves .WAV by jesusXXX (CC0) https://freesound.org/s/259697/
+- `steps/steps_gravel_2.ogg` effect, 9.0s, Footsteps_On_Rough_Gravel.wav by purplewalrus23 (CC0) https://freesound.org/s/267499/
+- `steps/floor_creak_1.ogg` effect, 2.6s, floorboards creaking by stondi (CC0) https://freesound.org/s/248258/
+- `steps/floor_creak_2.ogg` effect, 6.5s, Big door creak.wav by jemburyturner (CC0) https://freesound.org/s/273466/
+- `outside/wind_howl_1.ogg` ambience, 24.9s, Wind_Heulen_Wind howling_2.mp3 by Jeffreys2 (CC0) https://freesound.org/s/327771/
+- `outside/wind_howl_2.ogg` ambience, 11.2s, wind_howling_01.wav by Fasolt (CC0) https://freesound.org/s/113173/
+- `outside/wind_soft_1.ogg` ambience, 11.2s, light wind blowing.WAV by TaySwiftie13 (CC0) https://freesound.org/s/165345/
+- `outside/rain_window_1.ogg` ambience, 26.0s, rain - gutter - outside laudry room window.wav by Anthousai (CC0) https://freesound.org/s/398742/
+- `outside/rain_window_2.ogg` ambience, 20.0s, rain against window by bastipictures (CC0) https://freesound.org/s/243774/
+- `outside/rain_soft_1.ogg` ambience, 22.2s, Light Rainfall.mp3 by Yin_Yang_Jake007 (CC0) https://freesound.org/s/416961/
+- `outside/rain_soft_2.ogg` ambience, 17.0s, Light rain and birds by CraigSnedeker (CC0) https://freesound.org/s/192439/
+- `outside/thunder_far_1.ogg` effect, 16.6s, 6th May 2013 distant thunder by csengeri (CC0) https://freesound.org/s/187772/
+- `outside/thunder_far_2.ogg` effect, 13.7s, Distant Thunder isolated.wav by dr19 (CC0) https://freesound.org/s/414064/
+- `outside/thunder_close_1.ogg` effect, 21.6s, Thunder clap # 1.wav by the_yura (CC0) https://freesound.org/s/240230/
+- `outside/thunder_close_2.ogg` effect, 18.5s, Thunder clap # 2.wav by the_yura (CC0) https://freesound.org/s/240229/
+- `outside/night_crickets_1.ogg` ambience, 15.6s, crickets by FreethinkerAnon (CC0) https://freesound.org/s/129678/
+- `outside/night_crickets_2.ogg` ambience, 14.4s, Bugs at night Kauai.wav by tec studios (CC0) https://freesound.org/s/222640/
+- `outside/owl_1.ogg` effect, 5.7s, Owl Hooting.mp3 by howebzar (CC0) https://freesound.org/s/415153/
+- `outside/owl_2.ogg` effect, 8.0s, Owl Hooting with far away dog barking by gfrog (CC0) https://freesound.org/s/159726/
+- `outside/wolf_howl_1.ogg` effect, 6.0s, MonoWolves3.wav by JohnLaVine333 (CC0) https://freesound.org/s/220104/
+- `outside/wolf_howl_2.ogg` effect, 3.2s, wolf1.wav by genel (CC0) https://freesound.org/s/399184/
+- `outside/church_bell_1.ogg` effect, 20.0s, Churchbell 2 by derjuli (CC0) https://freesound.org/s/426216/
+- `outside/church_bell_2.ogg` effect, 16.3s, church_bell.wav by suonidigenova (CC0) https://freesound.org/s/55044/
+- `outside/train_night_1.ogg` ambience, 19.0s, Train Pass By.wav by DjangoAltona (CC0) https://freesound.org/s/103025/
+- `outside/tree_creak_1.ogg` effect, 16.0s, tree_creak_06.wav by Department64 (CC0) https://freesound.org/s/95264/
+- `outside/forest_night_1.ogg` ambience, 24.4s, Quiet Forest Ambience from Underneath Overhang by Yoyodaman234 (CC0) https://freesound.org/s/348830/
+- `body/breath_scared_1.ogg` effect, 6.6s, Girl_Gasp_Heavy_Breathing.wav by tcrocker68 (CC0) https://freesound.org/s/235586/
+- `body/breath_scared_2.ogg` effect, 16.2s, Frightened Breathing.aiff by nickrave (CC0) https://freesound.org/s/112557/
+- `body/breath_slow_1.ogg` effect, 9.4s, Male_Slow_Breathing_01 by Artmasterrich (CC0) https://freesound.org/s/345459/
+- `body/whisper_1.ogg` effect, 11.8s, Four_Voices_Whispering_5.wav by geoneo0 (CC0) https://freesound.org/s/193808/
+- `body/whisper_2.ogg` effect, 12.8s, Four_Voices_Whispering_4_wEcho.wav by geoneo0 (CC0) https://freesound.org/s/193815/
+- `body/sigh_1.ogg` effect, 2.7s, Sigh_3_Male_Deep by Drkvixn91 (CC0) https://freesound.org/s/318087/
+- `body/sigh_2.ogg` effect, 2.7s, Sigh_3_Male by Drkvixn91 (CC0) https://freesound.org/s/318088/
+- `body/gasp_1.ogg` effect, 1.1s, Gasp 5.wav by jayfrosting (CC0) https://freesound.org/s/333402/
+- `body/gasp_2.ogg` effect, 0.3s, Young male gasping, surprised/startled by dbbaker01 (CC0) https://freesound.org/s/397982/
+- `body/cough_old_1.ogg` effect, 2.9s, Man Coughing by ckvoiceover (CC0) https://freesound.org/s/401334/
+- `body/cough_old_2.ogg` effect, 3.6s, Breathless Coughing_2 by Drkvixn91 (CC0) https://freesound.org/s/317439/
+- `horror/hit_deep_1.ogg` effect, 4.3s, Big impact.wav by AudioPapkin (CC0) https://freesound.org/s/430977/
+- `horror/hit_deep_2.ogg` effect, 1.6s, Boom_C_06 by cabled_mess (CC0) https://freesound.org/s/350977/
+- `horror/strings_creepy_1.ogg` effect, 1.5s, violinDanger.wav by Wagna (CC0) https://freesound.org/s/325987/
+- `horror/strings_creepy_2.ogg` effect, 8.7s, Crazy Violin.wav by Timpan (CC0) https://freesound.org/s/170592/
+- `horror/metal_scrape_1.ogg` effect, 4.2s, Metallic_Scraping_Broad_Strokes.wav by mickyman5000 (CC0) https://freesound.org/s/340522/
+- `horror/metal_scrape_2.ogg` effect, 7.3s, Fork scraping metal 3 by humanoide7000 (CC0) https://freesound.org/s/328525/
+- `horror/ghost_moan_1.ogg` effect, 11.9s, ghost.wav by rainbowdasheve (CC0) https://freesound.org/s/239946/
+- `horror/ghost_moan_2.ogg` effect, 4.8s, Eerie Wind by BenjaminNelan (CC0) https://freesound.org/s/410369/
+- `outside/children_far_1.ogg` ambience, 22.1s, children distant.wav by cognito perceptu (CC0) https://freesound.org/s/84359/
+- `outside/carousel_1.ogg` effect, 8.2s, OrganLoop.ogg by MisterTood (CC0) https://freesound.org/s/9320/
+- `home/paper_rustle_1.ogg` effect, 11.0s, Letter Opening1.wav by achase4u (CC0) https://freesound.org/s/341805/
+- `home/paper_rustle_2.ogg` effect, 4.8s, paper_crumpling.wav by vibe_crc (CC0) https://freesound.org/s/59878/
+- `home/pen_write_1.ogg` effect, 17.2s, Writing with pencil 1 by fthgurdy (CC0) https://freesound.org/s/376704/
+- `home/pen_write_2.ogg` effect, 17.1s, Writing On Paper.wav by rivernile7 (CC0) https://freesound.org/s/234016/
+- `home/book_close_1.ogg` effect, 0.8s, Notebook close by Kukensius (CC0) https://freesound.org/s/320456/
+- `home/book_page_1.ogg` effect, 1.8s, PageRustle by Tomoyo Ichijouji (CC0) https://freesound.org/s/211246/
+- `home/book_page_2.ogg` effect, 3.5s, newspaper_open_point.wav by rambler52 (CC0) https://freesound.org/s/332112/
+- `home/curtain_1.ogg` effect, 1.2s, SHOWER CURTAIN SLIDING.wav by metrostock99 (CC0) https://freesound.org/s/345102/
+- `home/cloth_rustle_1.ogg` effect, 9.7s, flapping cloth.wav by memuse (CC0) https://freesound.org/s/280205/
+- `home/light_switch_1.ogg` effect, 2.3s, pressing a light toggle switch by hintringer (CC0) https://freesound.org/s/249931/
+- `home/light_switch_2.ogg` effect, 0.2s, click.wav by Reitanna (CC0) https://freesound.org/s/242866/
+- `home/lamp_buzz_1.ogg` ambience, 8.4s, Electricity 1 by PureAudioNinja (CC0) https://freesound.org/s/341609/
+- `home/lamp_buzz_2.ogg` ambience, 3.8s, Electricity 4 by PureAudioNinja (CC0) https://freesound.org/s/341612/
+- `outside/crow_1.ogg` effect, 12.7s, Raven many.mp3 by Bidone (CC0) https://freesound.org/s/69575/
+- `outside/crow_2.ogg` effect, 6.9s, Raven 2.mp3 by Bidone (CC0) https://freesound.org/s/67356/
+- `outside/crow_3.ogg` effect, 2.0s, Raven.mp3 by Bidone (CC0) https://freesound.org/s/66763/
+- `steps/steps_wood_1.ogg` effect, 9.1s, footsteps wooden dock low boomy.wav by lwdickens (CC0) https://freesound.org/s/275252/
+- `steps/steps_wood_2.ogg` effect, 10.8s, walking_footsteps_tennis_shoes_tile_floor_6.wav by daboy291 (CC0) https://freesound.org/s/138060/
+- `horror/gong_low_1.ogg` effect, 21.9s, Gong_Hits_slow.wav by jcdecha (CC0) https://freesound.org/s/235459/
+- `horror/gong_low_2.ogg` effect, 10.3s, gong bash high resonance by hiddenpersuader (CC0) https://freesound.org/s/155462/
+- `outside/wind_window_1.ogg` ambience, 7.9s, WindWhistle1.wav by ciaranm758 (CC0) https://freesound.org/s/422866/
+- `outside/wind_window_2.ogg` ambience, 7.9s, WindWhistleReverb2.wav by ciaranm758 (CC0) https://freesound.org/s/422863/
+- `outside/blizzard_1.ogg` ambience, 14.7s, Wind_Arctic_Storm_Breeze-004.wav by erothebest (CC0) https://freesound.org/s/407010/
+- `outside/blizzard_2.ogg` ambience, 13.8s, Wind_Arctic_Storm_Breeze-002.wav by erothebest (CC0) https://freesound.org/s/407012/
+- `outside/water_lake_1.ogg` ambience, 23.4s, 060516 lake biwa.mp3 by pflanigan (CC0) https://freesound.org/s/390287/
+- `outside/water_lake_2.ogg` ambience, 19.9s, boat_on_the_dock.wav by suonidigenova (CC0) https://freesound.org/s/55041/
+- `horror/whoosh_low_1.ogg` effect, 3.6s, Woosh_Low_Long02.wav by moogy73 (CC0) https://freesound.org/s/425701/
+- `horror/whoosh_low_2.ogg` effect, 0.4s, Woosh_Low_Short_01.wav by moogy73 (CC0) https://freesound.org/s/425704/
+- `horror/piano_low_1.ogg` effect, 3.6s, piano_string_hit_short 1 by Daphne_in_Wonderland (CC0) https://freesound.org/s/148763/
+- `horror/piano_low_2.ogg` effect, 1.5s, Piano F.wav by pinkyfinger (CC0) https://freesound.org/s/68446/
+- `horror/laugh_dark_1.ogg` effect, 11.2s, Male Dark/Evil Chuckle by cacti225 (CC0) https://freesound.org/s/405613/
+- `horror/laugh_dark_2.ogg` effect, 1.7s, Evil Laugh 1 by nicksta18 (CC0) https://freesound.org/s/353550/
+- `home/clock_chime_1.ogg` effect, 17.6s, Antique fireplace clock bell one strike by Kinoton (CC0) https://freesound.org/s/347139/
+- `home/clock_chime_2.ogg` effect, 26.6s, Delft chimes 1 by jmdh (CC0) https://freesound.org/s/388310/
+- `home/music_box_wind_1.ogg` effect, 4.7s, music box - wind up 01.wav by Anthousai (CC0) https://freesound.org/s/336608/
+- `horror/drone_dark_1.ogg` ambience, 60.0s, synthesized by Death Stories (own) scripts
+- `horror/drone_dark_2.ogg` ambience, 60.0s, synthesized by Death Stories (own) scripts
+- `horror/drone_warm_1.ogg` ambience, 60.0s, synthesized by Death Stories (own) scripts
+- `horror/drone_cold_1.ogg` ambience, 60.0s, synthesized by Death Stories (own) scripts
+- `body/heartbeat_slow_1.ogg` effect, 23.5s, synthesized by Death Stories (own) scripts
+- `body/heartbeat_fast_1.ogg` effect, 23.6s, synthesized by Death Stories (own) scripts
+- `horror/hit_low_1.ogg` effect, 3.3s, synthesized by Death Stories (own) scripts
+- `horror/hit_low_2.ogg` effect, 5.4s, synthesized by Death Stories (own) scripts
+- `horror/hit_soft_1.ogg` effect, 1.6s, synthesized by Death Stories (own) scripts
+- `horror/riser_slow_1.ogg` effect, 6.7s, synthesized by Death Stories (own) scripts
