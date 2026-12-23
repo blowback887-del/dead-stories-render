@@ -1,0 +1,32 @@
+{
+ "width": 1344,
+ "height": 768,
+ "style": "Cosy storybook gothic film still for adults, warm golden firelight and soft lamp glow fill the room, lived-in home full of small personal things, soft textures of wool, old wood, worn leather and paper, gentle shallow depth of field, rich honey, amber and brown colors, only a small touch of cold blue in the window, soft natural faces, intimate and comforting mood with one quiet unsettling detail, 35mm film, photorealistic, no text, no watermark.",
+ "items": [
+  {
+   "id": "01-death-home",
+   "seed": 51,
+   "refs": [
+    "refs/death.jpg"
+   ],
+   "prompt": "Medium shot. The hooded figure from image 1, face completely hidden in black shadow with two small glowing red eyes, sits comfortably in a big worn leather armchair by a crackling fireplace, a thick knitted plaid blanket over his knees, holding a steaming cup of tea in his skeletal bone hands. A ginger cat sleeps on his lap. Bookshelves, candles, slippers on the rug, old framed photographs, snow falling softly outside a small window. His scythe hangs on the coat rack next to a scarf. No microphone."
+  },
+  {
+   "id": "02-woman-kitchen",
+   "seed": 52,
+   "refs": [
+    "out/faces-v1/03-woman-beauty.jpg"
+   ],
+   "prompt": "Medium shot. The same beautiful woman with black hair and light grey eyes from image 1, hair loosely tied, wearing a soft oversized cream knitted sweater, stands in a small warm old kitchen at night with a tray of fresh bread, a gentle tired half-smile, looking at the camera. Copper pots, dried herbs, a kettle steaming on the stove, a lamp above the wooden table, jars with jam. The table behind her is set for two, but in the dark window behind her a hooded silhouette with two small red eyes stands outside in the snow."
+  },
+  {
+   "id": "03-boy-story",
+   "seed": 53,
+   "refs": [
+    "out/faces-v1/05-boy.jpg",
+    "refs/man.jpg"
+   ],
+   "prompt": "The same 10-year-old boy from image 1 in warm striped pyjamas and a knitted blanket sits on a rug next to the armchair of the same silver-haired older man in a dark green cable-knit cardigan from image 2, who reads him a big old book by the fireplace. Lamp light, mugs of cocoa with steam, a sleeping dog, crowded bookshelves, a patchwork quilt, snow in the window. On the wall behind them their shadows show a third, taller hooded shadow standing between them."
+  }
+ ]
+}
